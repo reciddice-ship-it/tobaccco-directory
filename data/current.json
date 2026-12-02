@@ -1,13 +1,13 @@
 {
   "source": "https://www.accessdata.fda.gov/scripts/searchtobacco/index.cfm?action=export.viewFile",
   "sourcePage": "https://www.accessdata.fda.gov/scripts/searchtobacco/",
-  "asOf": "11/23/2026",
-  "generatedAt": "2026-12-01T00:08:29.392Z",
+  "asOf": "12/01/2026",
+  "generatedAt": "2026-12-02T09:07:36.917Z",
   "totalRecords": 18015,
   "records": [
     {
       "company": "22nd Century Group Inc.",
-      "productName": "Moonlight®",
+      "productName": "MoonlightÂ®",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "PMTA - Marketing Granted Order",
@@ -20,11 +20,11 @@
       "associatedMrtp": "MR0000159",
       "additionalInformation": "The modified risk granted order for this product reflects a change in the product name to VLN King. Contact the manufacturer with questions.",
       "actionDateIso": "2019-12-17",
-      "id": "ec93390348de3458"
+      "id": "1953a2eba9698ecd"
     },
     {
       "company": "22nd Century Group Inc.",
-      "productName": "Moonlight® Menthol",
+      "productName": "MoonlightÂ® Menthol",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "PMTA - Marketing Granted Order",
@@ -37,7 +37,7 @@
       "associatedMrtp": "MR0000160",
       "additionalInformation": "The modified risk granted order for this product reflects a change in the product name to VLN King. Contact the manufacturer with questions.",
       "actionDateIso": "2019-12-17",
-      "id": "ac7e2acb974d6659"
+      "id": "01b32493975d0f0d"
     },
     {
       "company": "A. Fuente & Co., LLC",
@@ -730,11 +730,11 @@
       "decisionSummary": "N/A",
       "environmentalAssessment": "N/A",
       "fonsi": "N/A",
-      "stn": "GF2011051",
+      "stn": "GF2011051Â",
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-10-14",
-      "id": "e0a477f55602d338"
+      "id": "572ecc8efc5b864b"
     },
     {
       "company": "A. Fuente & Co., LLC",
@@ -3934,7 +3934,7 @@
     },
     {
       "company": "A. Fuente & Co., LLC",
-      "productName": "Don Carlos Ediciõn de Aniversario Robusto",
+      "productName": "Don Carlos EdiciÃµn de Aniversario Robusto",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -3947,7 +3947,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-03-09",
-      "id": "a76c12219d0f5de9"
+      "id": "05f2c109a6099a22"
     },
     {
       "company": "A. Fuente & Co., LLC",
@@ -8524,7 +8524,7 @@
     },
     {
       "company": "Al Fakher Distribution USA, Inc.",
-      "productName": "Al Fakher Cocktail Flavour 1000 grams",
+      "productName": "Al Fakher Cocktail Flavour 1000 gramsÂ",
       "category": "Waterpipe/Hookah",
       "subCategory": "Waterpipe/Hookah Tobacco Filler",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -8537,7 +8537,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-08-10",
-      "id": "4b268827cfcfce64"
+      "id": "96c8e9d26a814410"
     },
     {
       "company": "Al Fakher Distribution USA, Inc.",
@@ -9221,7 +9221,7 @@
     },
     {
       "company": "Al Fakher Distribution USA, Inc.",
-      "productName": "Al Fakher Grapefruit with Mint Flavour 250 grams",
+      "productName": "Al Fakher Grapefruit withÂ Mint Flavour 250 grams",
       "category": "Waterpipe/Hookah",
       "subCategory": "Waterpipe/Hookah Tobacco Filler",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -9234,7 +9234,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-01-19",
-      "id": "21fc3a5bb0717956"
+      "id": "d6f1ad8e27514b77"
     },
     {
       "company": "Al Fakher Distribution USA, Inc.",
@@ -9408,7 +9408,7 @@
     },
     {
       "company": "Al Fakher Distribution USA, Inc.",
-      "productName": "Al Fakher Vanilla Flavour 1000 grams",
+      "productName": "Al FakherÂ Vanilla Flavour 1000 grams",
       "category": "Waterpipe/Hookah",
       "subCategory": "Waterpipe/Hookah Tobacco Filler",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -9421,7 +9421,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-01-19",
-      "id": "5c81f148cd415577"
+      "id": "109d712d68e2be70"
     },
     {
       "company": "Al Fakher Distribution USA, Inc.",
@@ -12545,11 +12545,11 @@
       "decisionSummary": "https://www.fda.gov/media/153686/download?attachment",
       "environmentalAssessment": "-",
       "fonsi": "https://www.fda.gov/about-fda/page-not-found",
-      "stn": "EX0001271.PD7",
+      "stn": "EX0001271.PD7Â",
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-03-04",
-      "id": "04e0829c5fd95122"
+      "id": "22d188a9d0d894ef"
     },
     {
       "company": "Altadis U.S.A. Inc.",
@@ -20671,11 +20671,11 @@
       "decisionSummary": "N/A",
       "environmentalAssessment": "N/A",
       "fonsi": "N/A",
-      "stn": "GF1806005",
+      "stn": "GF1806005Â Â Â Â Â Â Â Â Â",
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2019-05-03",
-      "id": "6ad645301d3809e0"
+      "id": "f531809521a8ef78"
     },
     {
       "company": "Altadis U.S.A. Inc.",
@@ -20688,11 +20688,11 @@
       "decisionSummary": "N/A",
       "environmentalAssessment": "N/A",
       "fonsi": "N/A",
-      "stn": "GF1806006",
+      "stn": "GF1806006Â Â Â Â Â Â Â Â",
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2019-05-03",
-      "id": "60118069dba593de"
+      "id": "da3058666113d936"
     },
     {
       "company": "Altadis U.S.A. Inc.",
@@ -21368,11 +21368,11 @@
       "decisionSummary": "N/A",
       "environmentalAssessment": "N/A",
       "fonsi": "N/A",
-      "stn": "GF1806053",
+      "stn": "GF1806053Â Â Â Â Â Â Â Â Â",
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2019-07-26",
-      "id": "6364e378236bd181"
+      "id": "a4346858047f4036"
     },
     {
       "company": "Altadis U.S.A. Inc.",
@@ -32154,7 +32154,7 @@
     },
     {
       "company": "American Snuff Company, LLC",
-      "productName": "Grizzly Premium Natural Fine Cut",
+      "productName": "Grizzly Premium Natural Fine CutÂ",
       "category": "Smokeless",
       "subCategory": "Loose Moist Snuff",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -32167,7 +32167,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-05-04",
-      "id": "44feb22d14405acb"
+      "id": "8d7ecd1d4aae412d"
     },
     {
       "company": "Arango Cigar Company",
@@ -32290,7 +32290,7 @@
     },
     {
       "company": "Arango Cigar Company",
-      "productName": "Rattray?s Tobacco 3 Noggins",
+      "productName": "Rattrayâs Tobacco 3 Noggins",
       "category": "Pipe",
       "subCategory": "Pipe Tobacco Filler",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -32303,11 +32303,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2025-11-20",
-      "id": "209000f4ee4a0138"
+      "id": "62fb62c4f10b1870"
     },
     {
       "company": "Arango Cigar Company",
-      "productName": "Rattray?s Tobacco Accountants",
+      "productName": "Rattrayâs Tobacco Accountants",
       "category": "Pipe",
       "subCategory": "Pipe Tobacco Filler",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -32320,11 +32320,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2025-11-20",
-      "id": "e37b8a8c57bd8ece"
+      "id": "b7132dc3261bacb6"
     },
     {
       "company": "Arango Cigar Company",
-      "productName": "Rattray?s Tobacco Black Virginia",
+      "productName": "Rattrayâs Tobacco Black Virginia",
       "category": "Pipe",
       "subCategory": "Pipe Tobacco Filler",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -32337,11 +32337,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2025-11-20",
-      "id": "b49f30664138e3da"
+      "id": "400398e9f53324d1"
     },
     {
       "company": "Arango Cigar Company",
-      "productName": "Rattray?s Tobacco Dark Fragrant",
+      "productName": "Rattrayâs Tobacco Dark Fragrant",
       "category": "Pipe",
       "subCategory": "Pipe Tobacco Filler",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -32354,11 +32354,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2025-11-20",
-      "id": "b2b714c7dc6f140d"
+      "id": "d20a5f4fe06a2b2d"
     },
     {
       "company": "Arango Cigar Company",
-      "productName": "Rattray?s Tobacco Hal O The Wynd",
+      "productName": "Rattrayâs Tobacco Hal O The Wynd",
       "category": "Pipe",
       "subCategory": "Pipe Tobacco Filler",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -32371,11 +32371,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2025-11-20",
-      "id": "d3fdd177a7066f90"
+      "id": "2cef346bbb5340c7"
     },
     {
       "company": "Arango Cigar Company",
-      "productName": "Rattray?s Tobacco Jocks Mixture",
+      "productName": "Rattrayâs Tobacco Jocks Mixture",
       "category": "Pipe",
       "subCategory": "Pipe Tobacco Filler",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -32388,7 +32388,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2025-11-20",
-      "id": "d7d590ddea9ee9e9"
+      "id": "001ad8a0ec7440ab"
     },
     {
       "company": "Ashton Distributors Inc.",
@@ -34143,7 +34143,7 @@
     },
     {
       "company": "Atlas Pacific Manufacturing",
-      "productName": "Brennan???s",
+      "productName": "BrennanÆ??s",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -34156,7 +34156,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2015-09-25",
-      "id": "3b0e78e2278347f7"
+      "id": "75638a7c4a012d47"
     },
     {
       "company": "Atlas Pacific Manufacturing",
@@ -34330,7 +34330,7 @@
     },
     {
       "company": "Atlas Pacific Manufacturing",
-      "productName": "Carlito???s Way",
+      "productName": "CarlitoÆ??s Way",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -34343,7 +34343,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2015-09-25",
-      "id": "2ce26b017efd224f"
+      "id": "d20dd35862886b1b"
     },
     {
       "company": "Atlas Pacific Manufacturing",
@@ -34398,7 +34398,7 @@
     },
     {
       "company": "Atlas Pacific Manufacturing",
-      "productName": "Whelan???s Smoke Shop",
+      "productName": "WhelanÆ??s Smoke Shop",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -34411,7 +34411,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2015-09-25",
-      "id": "f45b37e9aa8e0e3c"
+      "id": "5e021fd720541d31"
     },
     {
       "company": "Atlas Pacific Manufacturing",
@@ -34551,7 +34551,7 @@
     },
     {
       "company": "Atlas Pacific Manufacturing",
-      "productName": "Easy???s",
+      "productName": "EasyÆ??s",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -34564,7 +34564,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2015-09-25",
-      "id": "6e102cf5b8459c04"
+      "id": "9472cb076bc6060f"
     },
     {
       "company": "Atlas Pacific Manufacturing",
@@ -34585,7 +34585,7 @@
     },
     {
       "company": "Atlas Pacific Manufacturing",
-      "productName": "Whelan???s",
+      "productName": "WhelanÆ??s",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -34598,7 +34598,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2015-09-25",
-      "id": "948f58c2097f659d"
+      "id": "9f0fc8e9a906edb6"
     },
     {
       "company": "Atlas Pacific Manufacturing",
@@ -34636,7 +34636,7 @@
     },
     {
       "company": "Atlas Pacific Manufacturing",
-      "productName": "Aaron???s Rock ???n??? Roll (049)",
+      "productName": "AaronÆ??s Rock Æ??nÆ?? Roll (049)",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -34649,11 +34649,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2015-09-25",
-      "id": "41dc3a609aaf5c93"
+      "id": "7fcea8af89a3a4cb"
     },
     {
       "company": "Atlas Pacific Manufacturing",
-      "productName": "Gord???s Smoke Shop",
+      "productName": "GordÆ??s Smoke Shop",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -34666,7 +34666,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2015-09-25",
-      "id": "0caec4e22101d574"
+      "id": "1e7acc1241d8329b"
     },
     {
       "company": "Atlas Pacific Manufacturing",
@@ -34704,7 +34704,7 @@
     },
     {
       "company": "Atlas Pacific Manufacturing",
-      "productName": "Voodoo Willy???s Smoke Hut",
+      "productName": "Voodoo WillyÆ??s Smoke Hut",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -34717,7 +34717,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2015-09-25",
-      "id": "fb83bd84accca95c"
+      "id": "50d73658869c6737"
     },
     {
       "company": "Atlas Pacific Manufacturing",
@@ -34806,7 +34806,7 @@
     },
     {
       "company": "Atlas Pacific Manufacturing",
-      "productName": "Smoker???s Corner",
+      "productName": "SmokerÆ??s Corner",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -34819,7 +34819,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2015-09-25",
-      "id": "aa2babe81ad22ff2"
+      "id": "f52e366099c972c1"
     },
     {
       "company": "Atlas Pacific Manufacturing",
@@ -34891,7 +34891,7 @@
     },
     {
       "company": "Atlas Pacific Manufacturing",
-      "productName": "Smokin??? J???s (075)",
+      "productName": "SmokinÆ?? JÆ??s (075)",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -34904,7 +34904,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2015-09-25",
-      "id": "2e8a3f0848e31776"
+      "id": "288dd0ae5ac9240e"
     },
     {
       "company": "Atlas Pacific Manufacturing",
@@ -35078,7 +35078,7 @@
     },
     {
       "company": "Atlas Pacific Manufacturing",
-      "productName": "Pandora???s Box",
+      "productName": "PandoraÆ??s Box",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -35091,7 +35091,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2015-09-25",
-      "id": "1aa68112a1380f0b"
+      "id": "7fed5c9915cc7b81"
     },
     {
       "company": "Atlas Pacific Manufacturing",
@@ -35197,7 +35197,7 @@
     },
     {
       "company": "Atlas Pacific Manufacturing",
-      "productName": "Aaron???s Rock and Roll (106)",
+      "productName": "AaronÆ??s Rock and Roll (106)",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -35210,7 +35210,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2015-09-25",
-      "id": "6f9fd6746ed875e1"
+      "id": "fa480c488ac22fef"
     },
     {
       "company": "Atlas Pacific Manufacturing",
@@ -39991,7 +39991,7 @@
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "RAW BLACK ORGANIC HEMP 1 ¼",
+      "productName": "RAW BLACK ORGANIC HEMP 1 Â¼",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -40004,7 +40004,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2022-08-02",
-      "id": "d9b68e877d55ceec"
+      "id": "2302e76ab93cdb70"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
@@ -40025,7 +40025,7 @@
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "ELEMENTS 1½",
+      "productName": "ELEMENTS 1Â½",
       "category": "Roll-Your-Own",
       "subCategory": "",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -40038,7 +40038,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2023-07-11",
-      "id": "7b4baa803b6c87db"
+      "id": "4aedcdea3a062615"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
@@ -40093,7 +40093,7 @@
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "ELEMENTS 1¼",
+      "productName": "ELEMENTS 1Â¼",
       "category": "Roll-Your-Own",
       "subCategory": "",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -40106,11 +40106,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2023-07-11",
-      "id": "67490fbb60bd38c1"
+      "id": "6ec416e0ad7eed4c"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "ELEMENTS 1 ¼ Perfect Fold",
+      "productName": "ELEMENTS 1 Â¼ Perfect Fold",
       "category": "Roll-Your-Own",
       "subCategory": "",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -40123,7 +40123,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2023-07-11",
-      "id": "7144392177776c86"
+      "id": "41bfc42e86d1272a"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
@@ -40144,7 +40144,7 @@
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "ELEMENTS RED 1¼",
+      "productName": "ELEMENTS RED 1Â¼",
       "category": "Roll-Your-Own",
       "subCategory": "",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -40157,11 +40157,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2023-07-11",
-      "id": "6c54061d72ec0bfc"
+      "id": "fbfb00e4ec0fdb59"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "RAWBLACK 1¼",
+      "productName": "RAWBLACK 1Â¼",
       "category": "Roll-Your-Own",
       "subCategory": "",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -40174,7 +40174,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2023-07-11",
-      "id": "fa25e5ae5bd0cfcb"
+      "id": "5a8e385b782cbb42"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
@@ -40280,7 +40280,7 @@
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "RAW Organic Hemp 1¼",
+      "productName": "RAW Organic Hemp 1Â¼",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -40293,7 +40293,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2023-08-02",
-      "id": "b8b30c8e53f49e9f"
+      "id": "bf724f5ae3424c11"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
@@ -40484,7 +40484,7 @@
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "RAW Organic ½",
+      "productName": "RAW Organic Â½",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -40497,7 +40497,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-07-31",
-      "id": "e2af189ca3f26e56"
+      "id": "739968a9c1f6d263"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
@@ -40620,7 +40620,7 @@
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "Raw Black King Size Slim",
+      "productName": "Raw Black King Size SlimÂ Â Â",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -40633,7 +40633,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-02-03",
-      "id": "b2347c353360e00a"
+      "id": "4c6632f86a882829"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
@@ -40654,7 +40654,7 @@
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "ELEMENTS RED 1 ¼",
+      "productName": "ELEMENTS RED 1 Â¼",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -40667,11 +40667,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-07-23",
-      "id": "3cc30a286b731b14"
+      "id": "46ec83b2137a7533"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "RAWBLACK 1 ¼",
+      "productName": "RAWBLACK 1 Â¼",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -40684,7 +40684,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-07-23",
-      "id": "431370bb4b4b1748"
+      "id": "01677e043cd55b80"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
@@ -40790,7 +40790,7 @@
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "Elements 1 ¼",
+      "productName": "Elements 1 Â¼",
       "category": "Roll-Your-Own",
       "subCategory": "Roll-Your-Own Tobacco Filler",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -40803,11 +40803,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-05-27",
-      "id": "372405cc50e8aefa"
+      "id": "13e4044b3740f521"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "Elements 1 ½",
+      "productName": "Elements 1 Â½",
       "category": "Roll-Your-Own",
       "subCategory": "Roll-Your-Own Tobacco Filler",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -40820,7 +40820,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-05-27",
-      "id": "563871991ac2ce5d"
+      "id": "e28eb53b4e474e37"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
@@ -40858,7 +40858,7 @@
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "Elements 1 ¼ Perfect Fold",
+      "productName": "Elements 1 Â¼ Perfect Fold",
       "category": "Roll-Your-Own",
       "subCategory": "Roll-Your-Own Tobacco Filler",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -40871,7 +40871,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-05-27",
-      "id": "417d425a33059af1"
+      "id": "7d35bd5de2314e84"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
@@ -40960,7 +40960,7 @@
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "Elements Rolls Ultra Thin 1 ¼",
+      "productName": "Elements Rolls Ultra Thin 1 Â¼Â",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -40973,11 +40973,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-09-02",
-      "id": "39483034a4fb6085"
+      "id": "e7cde1bae8e24fec"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "Elements Rolls Ultra Thin 1 ½",
+      "productName": "Elements Rolls Ultra Thin 1 Â½",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -40990,7 +40990,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-09-02",
-      "id": "f6adf73e5c2d9ba4"
+      "id": "46d100eea24f0756"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
@@ -41011,7 +41011,7 @@
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "Elements Refills 1 ¼",
+      "productName": "Elements Refills 1 Â¼Â",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -41024,7 +41024,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-09-02",
-      "id": "afe931302ca14244"
+      "id": "8a3e26030809ff7b"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
@@ -41164,7 +41164,7 @@
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "RAW ORGANIC HEMP CONNOISSEUR 1 ¼ (with tips)",
+      "productName": "RAW ORGANIC HEMP CONNOISSEUR 1 Â¼ (with tips)",
       "category": "Roll-Your-Own",
       "subCategory": "Paper Tip",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -41177,11 +41177,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2022-09-30",
-      "id": "35b2c46a55f46c25"
+      "id": "fee4993ac3621fe6"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "RAW ORGANIC HEMP CONNOISSEUR 1 ¼ (with tips)",
+      "productName": "RAW ORGANIC HEMP CONNOISSEUR 1 Â¼ (with tips)",
       "category": "Roll-Your-Own",
       "subCategory": "Paper Tip",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -41194,11 +41194,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2022-09-30",
-      "id": "35b2c46a55f46c25"
+      "id": "fee4993ac3621fe6"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "RAW ORGANIC HEMP ARTESANO 1 ¼ WITH TRAY + PAPERS + TIPS",
+      "productName": "RAW ORGANIC HEMP ARTESANO 1 Â¼ WITH TRAY + PAPERS + TIPS",
       "category": "Roll-Your-Own",
       "subCategory": "Paper Tip",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -41211,11 +41211,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2022-09-30",
-      "id": "cae4453f195818d1"
+      "id": "e693de875870f373"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "RAW ORGANIC HEMP ARTESANO 1 ¼ WITH TRAY + PAPERS + TIPS",
+      "productName": "RAW ORGANIC HEMP ARTESANO 1 Â¼ WITH TRAY + PAPERS + TIPS",
       "category": "Roll-Your-Own",
       "subCategory": "Paper Tip",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -41228,7 +41228,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2022-09-30",
-      "id": "cae4453f195818d1"
+      "id": "e693de875870f373"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
@@ -41249,7 +41249,7 @@
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
-      "productName": "RAW ORGANIC HEMP 1¼",
+      "productName": "RAW ORGANIC HEMP 1Â¼",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -41262,7 +41262,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2022-05-12",
-      "id": "2e0cd85272e8e771"
+      "id": "44d84b7df0d1959c"
     },
     {
       "company": "BBK Tobacco & Foods LLP dba HBI International",
@@ -43102,7 +43102,7 @@
     },
     {
       "company": "Blunt Wrap U.S.A., Inc.",
-      "productName": "Blunt Wrap 1 ¼ Orange",
+      "productName": "Blunt Wrap 1 Â¼ Orange",
       "category": "Roll-Your-Own",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -43115,7 +43115,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-04-05",
-      "id": "b557363ad063b0e4"
+      "id": "faa6b7c2d6fcb45f"
     },
     {
       "company": "Blunt Wrap U.S.A., Inc.",
@@ -61343,7 +61343,7 @@
     },
     {
       "company": "Davidoff of Geneva USA, Inc.",
-      "productName": "CUSANO MC CONNECTICUT CAFÉ ROBUSTO CELLOPHANE-20",
+      "productName": "CUSANO MC CONNECTICUT CAFÃ ROBUSTO CELLOPHANE-20",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -61356,7 +61356,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-07-20",
-      "id": "5db5ccbc03da6caa"
+      "id": "39f8737759b812aa"
     },
     {
       "company": "Davidoff of Geneva USA, Inc.",
@@ -72291,7 +72291,7 @@
     },
     {
       "company": "Fumare Internationale Corp.",
-      "productName": "Allegria Cervantes 6½ x 42 Box of 25",
+      "productName": "Allegria Cervantes 6Â½ x 42 Box of 25",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -72304,11 +72304,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-03-19",
-      "id": "2b2a9619a77dab1c"
+      "id": "d9334050666d8e1c"
     },
     {
       "company": "Fumare Internationale Corp.",
-      "productName": "Allegria Corona 5 ½ x 42 Box of 25",
+      "productName": "Allegria Corona 5 Â½ x 42 Box of 25",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -72321,7 +72321,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-03-19",
-      "id": "f28ceeda2a013f93"
+      "id": "4b5f9886b5335ca1"
     },
     {
       "company": "Fumare Internationale Corp.",
@@ -75759,7 +75759,7 @@
     },
     {
       "company": "Fumari Inc.",
-      "productName": "Fumari Lemon Mint Hookah Tobacco ? 250 grams",
+      "productName": "Fumari Lemon Mint Hookah Tobacco â 250 grams",
       "category": "Waterpipe/Hookah",
       "subCategory": "Waterpipe/Hookah Tobacco Filler",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -75772,11 +75772,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2025-06-05",
-      "id": "69ab7a63b18eb747"
+      "id": "3c9b2e68af354ede"
     },
     {
       "company": "Fumari Inc.",
-      "productName": "Fumari White Peach Hookah Tobacco ? 250 grams",
+      "productName": "Fumari White Peach Hookah Tobacco â 250 grams",
       "category": "Waterpipe/Hookah",
       "subCategory": "Waterpipe/Hookah Tobacco Filler",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -75789,7 +75789,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2025-06-05",
-      "id": "55903d83e342a82d"
+      "id": "bb578ca56f499f90"
     },
     {
       "company": "Fumari Inc.",
@@ -75810,7 +75810,7 @@
     },
     {
       "company": "Fumari Inc.",
-      "productName": "Fumari Mint Hookah Tobacco ? 250 grams",
+      "productName": "Fumari Mint Hookah Tobacco â 250 grams",
       "category": "Waterpipe/Hookah",
       "subCategory": "Waterpipe/Hookah Tobacco Filler",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -75823,7 +75823,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2025-06-05",
-      "id": "cfdc1a91e3398eda"
+      "id": "4535eb00b4baa1a6"
     },
     {
       "company": "Fumari Inc.",
@@ -91977,7 +91977,7 @@
     },
     {
       "company": "Global Tobacco LLC",
-      "productName": "Clipper Smooth 100?s Box",
+      "productName": "Clipper Smooth 100âs Box",
       "category": "Cigar",
       "subCategory": "Filtered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -91990,11 +91990,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2026-06-29",
-      "id": "ffba26d831754897"
+      "id": "342bc5f51029d422"
     },
     {
       "company": "Global Tobacco LLC",
-      "productName": "Supreme Blend Full Flavor 100?s Box",
+      "productName": "Supreme Blend Full Flavor 100âs Box",
       "category": "Cigar",
       "subCategory": "Filtered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -92007,11 +92007,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2026-06-29",
-      "id": "ec6515e3e29cb704"
+      "id": "67fc9123ac35e393"
     },
     {
       "company": "Global Tobacco LLC",
-      "productName": "Clipper Vanilla 100?s Box",
+      "productName": "Clipper Vanilla 100âs Box",
       "category": "Cigar",
       "subCategory": "Filtered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -92024,7 +92024,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2026-06-29",
-      "id": "0adc893ddd4c7032"
+      "id": "58c0bcb249e1169b"
     },
     {
       "company": "Global Tobacco LLC",
@@ -104200,7 +104200,7 @@
     },
     {
       "company": "Guantanamera Cigars Co.",
-      "productName": "Natural Double Corona 7 ½ x 50 Box of 25",
+      "productName": "Natural Double Corona 7 Â½ x 50 Box of 25",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -104213,7 +104213,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-02-11",
-      "id": "387672efe7b5dea3"
+      "id": "a2b95af7ebb58b51"
     },
     {
       "company": "Guantanamera Cigars Co.",
@@ -104268,7 +104268,7 @@
     },
     {
       "company": "Guantanamera Cigars Co.",
-      "productName": "Natural Lonsdale 6 ½ x 42 Box of 25",
+      "productName": "Natural Lonsdale 6 Â½ x 42 Box of 25",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -104281,7 +104281,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-02-11",
-      "id": "2c24e7511ab77fa5"
+      "id": "8d9d936346074452"
     },
     {
       "company": "Guantanamera Cigars Co.",
@@ -107430,7 +107430,7 @@
     },
     {
       "company": "Helix Innovations LLC",
-      "productName": "on! nicotine pouches 2 mg Cappuccino",
+      "productName": "on! nicotine pouches 2 mg CappuccinoÂ",
       "category": "Other",
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
@@ -107443,11 +107443,11 @@
       "associatedMrtp": "",
       "additionalInformation": "This product is commonly referred to as a nicotine pouch.",
       "actionDateIso": "2026-08-04",
-      "id": "528b047e7c17ad1e"
+      "id": "e95a1e40cc1754bb"
     },
     {
       "company": "Helix Innovations LLC",
-      "productName": "on! nicotine pouches 4 mg Cappuccino",
+      "productName": "on! nicotine pouches 4 mg CappuccinoÂ",
       "category": "Other",
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
@@ -107460,11 +107460,11 @@
       "associatedMrtp": "",
       "additionalInformation": "This product is commonly referred to as a nicotine pouch.",
       "actionDateIso": "2026-08-04",
-      "id": "5650527511a23511"
+      "id": "71afc798252efe61"
     },
     {
       "company": "Helix Innovations LLC",
-      "productName": "on! nicotine pouches 2 mg Autumn Spice",
+      "productName": "on! nicotine pouches 2 mg Autumn SpiceÂ",
       "category": "Other",
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
@@ -107477,7 +107477,7 @@
       "associatedMrtp": "",
       "additionalInformation": "This product is commonly referred to as a nicotine pouch.",
       "actionDateIso": "2026-08-04",
-      "id": "aedb322e2f19ab52"
+      "id": "e3894b74eb9f7a8b"
     },
     {
       "company": "Helix Innovations LLC",
@@ -107582,8 +107582,8 @@
       "id": "085ac412adba1645"
     },
     {
-      "company": "Helix Innovations LLC",
-      "productName": "on! nicotine pouches 4 mg Rich Berry",
+      "company": "Helix Innovations LLCÂ",
+      "productName": "on! nicotine pouchesÂ 4Â mg Rich BerryÂ",
       "category": "Other",
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
@@ -107596,11 +107596,11 @@
       "associatedMrtp": "",
       "additionalInformation": "Director's Review",
       "actionDateIso": "2026-08-19",
-      "id": "9ed40777924edb0f"
+      "id": "f920873f3be52421"
     },
     {
-      "company": "Helix Innovations LLC",
-      "productName": "on! nicotine pouches 4 mg Autumn Spice",
+      "company": "Helix Innovations LLCÂ",
+      "productName": "on! nicotine pouchesÂ 4Â mgÂ Autumn SpiceÂ",
       "category": "Other",
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
@@ -107613,7 +107613,7 @@
       "associatedMrtp": "",
       "additionalInformation": "Director's Review",
       "actionDateIso": "2026-08-19",
-      "id": "96f62f3c0619bc44"
+      "id": "de5c8891c1bb97ad"
     },
     {
       "company": "Hestia Trading LLC",
@@ -108229,7 +108229,7 @@
     },
     {
       "company": "ITG Brands LLC",
-      "productName": "Winston Full Flavor 100?s Box",
+      "productName": "Winston Full Flavor 100âs Box",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -108242,7 +108242,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2026-06-17",
-      "id": "eb6b839aefa42eb0"
+      "id": "e2ddb961fe5cfb34"
     },
     {
       "company": "ITG Brands LLC",
@@ -108790,7 +108790,7 @@
     },
     {
       "company": "ITG Brands, LLC",
-      "productName": "Salem Gold Box",
+      "productName": "Salem Gold BoxÂ",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -108803,7 +108803,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2019-11-19",
-      "id": "7f29bbb795805ad5"
+      "id": "ddeb93ad6a18fda4"
     },
     {
       "company": "ITG Brands, LLC",
@@ -109028,7 +109028,7 @@
     },
     {
       "company": "ITG Brands, LLC",
-      "productName": "USA Gold Menthol Green 100s Soft Pack",
+      "productName": "USA Gold Menthol GreenÂ 100s Soft Pack",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -109041,11 +109041,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-01-25",
-      "id": "8122816d42489245"
+      "id": "3d340bc6d45f9864"
     },
     {
       "company": "ITG Brands, LLC",
-      "productName": "USA Gold Gold 100s Box",
+      "productName": "USA Gold GoldÂ 100s Box",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -109058,11 +109058,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-01-25",
-      "id": "241fa9a56eeaab17"
+      "id": "8dbfc2ee7a8e70cf"
     },
     {
       "company": "ITG Brands, LLC",
-      "productName": "USA Gold Gold 100s Soft Pack",
+      "productName": "USA Gold GoldÂ 100s Soft Pack",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -109075,11 +109075,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-01-25",
-      "id": "7cbef0c8cff2d8c3"
+      "id": "3b8a5414cf852790"
     },
     {
       "company": "ITG Brands, LLC",
-      "productName": "USA Gold Red 100s Box",
+      "productName": "USA Gold RedÂ 100s Box",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -109092,11 +109092,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-01-25",
-      "id": "b4da8b70e7b9c9af"
+      "id": "f89793708911b022"
     },
     {
       "company": "ITG Brands, LLC",
-      "productName": "USA Gold Red 100s Soft Pack",
+      "productName": "USA Gold RedÂ 100s Soft Pack",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -109109,7 +109109,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-01-25",
-      "id": "ee0dd50ebfaacaf7"
+      "id": "e797c079ada5b6b4"
     },
     {
       "company": "ITG Brands, LLC",
@@ -109164,7 +109164,7 @@
     },
     {
       "company": "ITG Brands, LLC",
-      "productName": "USA Gold Menthol Green 100s Box",
+      "productName": "USA Gold Menthol GreenÂ 100s Box",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -109177,7 +109177,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-01-25",
-      "id": "ee94dffe4c15a318"
+      "id": "33b1ede145df49b0"
     },
     {
       "company": "ITG Brands, LLC",
@@ -111323,7 +111323,7 @@
     },
     {
       "company": "J. Conrad Seneca d/b/a Six Nations Manufacturing(\"Six Nations\")",
-      "productName": "Cayuga 100?s Box (Blue)",
+      "productName": "Cayuga 100âs Box (Blue)",
       "category": "Cigarette",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -111336,11 +111336,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-04-05",
-      "id": "ad26e585632c037c"
+      "id": "b23c1ceef3ff1874"
     },
     {
       "company": "J. Conrad Seneca d/b/a Six Nations Manufacturing(\"Six Nations\")",
-      "productName": "Cayuga 100?s Box (Dark Green)",
+      "productName": "Cayuga 100âs Box (Dark Green)",
       "category": "Cigarette",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -111353,11 +111353,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-04-05",
-      "id": "0bafe8490fc4816e"
+      "id": "395172f39b456f29"
     },
     {
       "company": "J. Conrad Seneca d/b/a Six Nations Manufacturing(\"Six Nations\")",
-      "productName": "Cayuga 100?s Box (Gold)",
+      "productName": "Cayuga 100âs Box (Gold)",
       "category": "Cigarette",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -111370,11 +111370,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-04-05",
-      "id": "a260d4f16c1bcda2"
+      "id": "14f822930c84aad5"
     },
     {
       "company": "J. Conrad Seneca d/b/a Six Nations Manufacturing(\"Six Nations\")",
-      "productName": "Cayuga 100?s Box (Light Green)",
+      "productName": "Cayuga 100âs Box (Light Green)",
       "category": "Cigarette",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -111387,11 +111387,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-04-05",
-      "id": "f92cb0ddc01568f7"
+      "id": "c64fbeb6cd378d2a"
     },
     {
       "company": "J. Conrad Seneca d/b/a Six Nations Manufacturing(\"Six Nations\")",
-      "productName": "Cayuga 100?s Box (Medium Green)",
+      "productName": "Cayuga 100âs Box (Medium Green)",
       "category": "Cigarette",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -111404,7 +111404,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-04-05",
-      "id": "9a1dc9be1658d8cc"
+      "id": "f4f9ceb8198621e2"
     },
     {
       "company": "J. Conrad Seneca d/b/a Six Nations Manufacturing(\"Six Nations\")",
@@ -116542,7 +116542,7 @@
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® Shorts",
+      "productName": "Black & MildÂ® Shorts",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -116555,7 +116555,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2019-01-29",
-      "id": "7bb87d5319862144"
+      "id": "5459c9c48c7c846d"
     },
     {
       "company": "John Middleton Co.",
@@ -116763,7 +116763,7 @@
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® Estate Blend",
+      "productName": "Black & MildÂ® Estate BlendÂ",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -116776,7 +116776,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-06-03",
-      "id": "79d0b6ee433a4cc5"
+      "id": "dfc04f6f67136a4c"
     },
     {
       "company": "John Middleton Co.",
@@ -116797,7 +116797,7 @@
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® Sweet Wood Tip",
+      "productName": "Black & MildÂ® Sweet Wood Tip",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -116810,11 +116810,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-06-24",
-      "id": "f6bb8eaa8706ddca"
+      "id": "7ee298ac67f32955"
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® Cream",
+      "productName": "Black & MildÂ® Cream",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -116827,11 +116827,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-06-24",
-      "id": "45e595de3fd26f52"
+      "id": "05cca60cb603f360"
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® Sweets",
+      "productName": "Black & MildÂ® Sweets",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -116844,11 +116844,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-06-24",
-      "id": "f52b571b086e072c"
+      "id": "e97c31d4e4735a52"
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® Apple",
+      "productName": "Black & MildÂ® Apple",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -116861,11 +116861,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-06-24",
-      "id": "4509494b3ad3a51a"
+      "id": "65924887edcded78"
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® Select",
+      "productName": "Black & MildÂ® Select",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -116878,11 +116878,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-06-24",
-      "id": "3bf42faa519cca9f"
+      "id": "13e9ede07fc0cfe3"
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® White Label",
+      "productName": "Black & MildÂ® White Label",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -116895,11 +116895,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-06-08",
-      "id": "ff24808fa81e4af8"
+      "id": "ccc72fcc2f12be0c"
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® Red Label Wood Tip",
+      "productName": "Black & MildÂ® Red Label Wood Tip",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -116912,11 +116912,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-06-08",
-      "id": "6edbe4b93ba134ca"
+      "id": "7b9807037bba11d8"
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® Autumn",
+      "productName": "Black & MildÂ® Autumn",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -116929,11 +116929,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-06-08",
-      "id": "0bbd41dc3a59c1ad"
+      "id": "0f831c5a3b8fb17b"
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® Red Label",
+      "productName": "Black & MildÂ® Red Label",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -116946,7 +116946,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-06-08",
-      "id": "3d6a9377340d6c7f"
+      "id": "36dff88f4006d4a9"
     },
     {
       "company": "John Middleton Co.",
@@ -117001,7 +117001,7 @@
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® Blues",
+      "productName": "Black & MildÂ® BluesÂ",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -117014,11 +117014,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-08-25",
-      "id": "f833741d7f29caea"
+      "id": "e8eb796e55867f0f"
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® 808 Wood Tip",
+      "productName": "Black & MildÂ® 808 Wood Tip",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -117031,11 +117031,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-04-22",
-      "id": "ca453b6da827f013"
+      "id": "c21540b8d02e08dd"
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® Horizon Wood Tip",
+      "productName": "Black & MildÂ® Horizon Wood Tip",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -117048,11 +117048,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-04-22",
-      "id": "6e92f95cd4716bc7"
+      "id": "c2ac1f628137370e"
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® Blues Wood Tip",
+      "productName": "Black & MildÂ® Blues Wood Tip",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -117065,11 +117065,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-08-25",
-      "id": "aee0f8fd0fcdd35c"
+      "id": "7ad2eb2f3290dad1"
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® Horizon",
+      "productName": "Black & MildÂ® Horizon",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -117082,11 +117082,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-04-22",
-      "id": "8ff50613cbb867f8"
+      "id": "6ae776cec326fb69"
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® 808",
+      "productName": "Black & MildÂ® 808",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -117099,11 +117099,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-04-22",
-      "id": "8d4e35b8e2348681"
+      "id": "1065db35282d3730"
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® Vinyl Wood Tip",
+      "productName": "Black & MildÂ® Vinyl Wood Tip",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -117116,11 +117116,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-04-22",
-      "id": "a7a60804f40edcfd"
+      "id": "74392ece2a6b6add"
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® Vinyl",
+      "productName": "Black & MildÂ® Vinyl",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -117133,11 +117133,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-04-22",
-      "id": "9e0c1f3d5f74afa2"
+      "id": "4763b6e14c18087c"
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® Red Label",
+      "productName": "Black & MildÂ® Red Label",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -117150,11 +117150,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2022-01-19",
-      "id": "2d4a4f519549b508"
+      "id": "369adba2917fa7b9"
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® Red Label FT",
+      "productName": "Black & MildÂ® Red Label FT",
       "category": "Cigar",
       "subCategory": "Filtered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -117167,11 +117167,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2022-01-19",
-      "id": "87939b7e599084b3"
+      "id": "75d9ab57955e9b4c"
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® Red Label Wood Tip",
+      "productName": "Black & MildÂ® Red Label Wood Tip",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -117184,7 +117184,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2022-01-19",
-      "id": "baa263e2ef771e0c"
+      "id": "409a0d2775297a4d"
     },
     {
       "company": "John Middleton Co.",
@@ -117205,7 +117205,7 @@
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® Casino",
+      "productName": "Black & MildÂ® Casino",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -117218,11 +117218,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2022-01-19",
-      "id": "6245899695b9f098"
+      "id": "f22b824b9790e9a9"
     },
     {
       "company": "John Middleton Co.",
-      "productName": "Black & Mild® Casino Wood Tip",
+      "productName": "Black & MildÂ® Casino Wood Tip",
       "category": "Cigar",
       "subCategory": "Unfiltered, Sheet-Wrapped",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -117235,7 +117235,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2022-01-19",
-      "id": "85c9dfd6c667ada3"
+      "id": "071547bc5c0535e5"
     },
     {
       "company": "John Middleton Co.",
@@ -118667,7 +118667,7 @@
     },
     {
       "company": "Joya De Nicaragua S.A.",
-      "productName": "Antaño 1970 Perfecto",
+      "productName": "AntaÃ±o 1970 Perfecto",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -118680,11 +118680,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-09-21",
-      "id": "705b94cfea5a105e"
+      "id": "a2e087eb0f57f8da"
     },
     {
       "company": "Joya De Nicaragua S.A.",
-      "productName": "Antaño 1970 Robusto Grande",
+      "productName": "AntaÃ±o 1970 Robusto Grande",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -118697,11 +118697,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-09-21",
-      "id": "8745e041482fd8c8"
+      "id": "02ea692609731613"
     },
     {
       "company": "Joya De Nicaragua S.A.",
-      "productName": "Antaño 1970 Lancero",
+      "productName": "AntaÃ±o 1970 Lancero",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -118714,11 +118714,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-09-21",
-      "id": "80906aeac8a45938"
+      "id": "5de4b626979d9afc"
     },
     {
       "company": "Joya De Nicaragua S.A.",
-      "productName": "Antaño 1970 Machito",
+      "productName": "AntaÃ±o 1970 Machito",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -118731,11 +118731,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-09-29",
-      "id": "ff5e469f5a751eec"
+      "id": "a868e070f826bf9e"
     },
     {
       "company": "Joya De Nicaragua S.A.",
-      "productName": "Antaño 1970 Gran Consul",
+      "productName": "AntaÃ±o 1970 Gran Consul",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -118748,11 +118748,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-05-10",
-      "id": "962b60f17c16591c"
+      "id": "8d40e60b38d41cb4"
     },
     {
       "company": "Joya De Nicaragua S.A.",
-      "productName": "Antaño 1970 Belicoso",
+      "productName": "AntaÃ±o 1970 Belicoso",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -118765,11 +118765,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-09-24",
-      "id": "1457d538f2e68c48"
+      "id": "32e1fb4008fb6332"
     },
     {
       "company": "Joya De Nicaragua S.A.",
-      "productName": "Antaño 1970 Consul",
+      "productName": "AntaÃ±o 1970 Consul",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -118782,11 +118782,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-09-24",
-      "id": "05de31ce570fe967"
+      "id": "752f4cba38ba93d7"
     },
     {
       "company": "Joya De Nicaragua S.A.",
-      "productName": "Antaño 1970 Churchill",
+      "productName": "AntaÃ±o 1970 Churchill",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -118799,11 +118799,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-09-24",
-      "id": "46778a54f6e9ae75"
+      "id": "33c6ac8f20933fd5"
     },
     {
       "company": "Joya De Nicaragua S.A.",
-      "productName": "Antaño Gran Reserva Belicoso",
+      "productName": "AntaÃ±o Gran Reserva Belicoso",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -118816,7 +118816,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-11-05",
-      "id": "d568d63581267335"
+      "id": "961e07a4b461abdf"
     },
     {
       "company": "Joya De Nicaragua S.A.",
@@ -122450,11 +122450,11 @@
       "decisionSummary": "N/A",
       "environmentalAssessment": "N/A",
       "fonsi": "N/A",
-      "stn": "GF2013611",
+      "stn": "GF2013611Â",
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-10-15",
-      "id": "34635e5e09ac5684"
+      "id": "96faf2edaf5f0d0c"
     },
     {
       "company": "LGMYC L.P.",
@@ -124796,11 +124796,11 @@
       "decisionSummary": "N/A",
       "environmentalAssessment": "N/A",
       "fonsi": "N/A",
-      "stn": "GF2012240",
+      "stn": "GF2012240Â",
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-06-30",
-      "id": "8e5b607a192ce358"
+      "id": "6d639c440b4a1545"
     },
     {
       "company": "La Aurora, S.A.",
@@ -125263,7 +125263,7 @@
     },
     {
       "company": "La Aurora, S.A.",
-      "productName": "King Pin 4 ½ x 30 Watermelon DP 10 packs of 5",
+      "productName": "King Pin 4 Â½ x 30 Watermelon DP 10 packs of 5",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -125276,7 +125276,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-09-17",
-      "id": "d4325e15386f5afe"
+      "id": "83968bc907c9956d"
     },
     {
       "company": "La Aurora, S.A.",
@@ -125331,7 +125331,7 @@
     },
     {
       "company": "La Aurora, S.A.",
-      "productName": "King Pin 4 ½ x 30 Watermelon Box of 50",
+      "productName": "King Pin 4 Â½ x 30 Watermelon Box of 50",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -125344,11 +125344,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-09-22",
-      "id": "b0eb6863047d7018"
+      "id": "24de284f5524dee3"
     },
     {
       "company": "La Aurora, S.A.",
-      "productName": "King Pin 4 ½ x 40 Watermelon Box of 50",
+      "productName": "King Pin 4 Â½ x 40 Watermelon Box of 50",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -125361,7 +125361,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-09-22",
-      "id": "3b17e0e41834aaa6"
+      "id": "3f6d901f41cc018d"
     },
     {
       "company": "La Aurora, S.A.",
@@ -125773,7 +125773,7 @@
     },
     {
       "company": "La Aurora, S.A.",
-      "productName": "CAO Moontrance Tubo 4 ¾ x 28 Carton of 20",
+      "productName": "CAO Moontrance Tubo 4 Â¾ x 28 Carton of 20",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -125786,7 +125786,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2022-02-16",
-      "id": "1019abb1c477a632"
+      "id": "22b715eed1e3cab8"
     },
     {
       "company": "La Aurora, S.A.",
@@ -125807,7 +125807,7 @@
     },
     {
       "company": "La Aurora, S.A.",
-      "productName": "CAO Corona Gold Honey 5 ¼ x 43 Box of 20",
+      "productName": "CAO Corona Gold Honey 5 Â¼ x 43 Box of 20",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -125820,7 +125820,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2022-02-18",
-      "id": "404f83fe13420e9c"
+      "id": "907b99c18037491d"
     },
     {
       "company": "La Aurora, S.A.",
@@ -126079,7 +126079,7 @@
     },
     {
       "company": "La Aurora, S.A.",
-      "productName": "CAO Corona Eileen's Dreams 5 ¼ x 43 Box of 20",
+      "productName": "CAO Corona Eileen's Dreams 5 Â¼ x 43 Box of 20",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -126092,7 +126092,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2022-03-18",
-      "id": "68d13ed3564ce37d"
+      "id": "8ccb0135759c0c34"
     },
     {
       "company": "La Aurora, S.A.",
@@ -131970,11 +131970,11 @@
       "decisionSummary": "N/A",
       "environmentalAssessment": "N/A",
       "fonsi": "N/A",
-      "stn": "GF2011400",
+      "stn": "GF2011400Â",
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-09-09",
-      "id": "b41fb6024af05850"
+      "id": "c014abf5ed559e7e"
     },
     {
       "company": "Laudisi Enterprises, Inc.",
@@ -138549,11 +138549,11 @@
       "decisionSummary": "N/A",
       "environmentalAssessment": "N/A",
       "fonsi": "N/A",
-      "stn": "GF2013773",
+      "stn": "GF2013773Â",
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-01-26",
-      "id": "6bf1a01dabfa59c9"
+      "id": "2722600b6719083f"
     },
     {
       "company": "Medwakh.com Inc",
@@ -142935,11 +142935,11 @@
       "decisionSummary": "N/A",
       "environmentalAssessment": "N/A",
       "fonsi": "N/A",
-      "stn": "GF2014193",
+      "stn": "GF2014193Â",
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-05-19",
-      "id": "d13178ea4c69a8da"
+      "id": "4f41916b139d1f9b"
     },
     {
       "company": "Medwakh.com Inc",
@@ -146139,7 +146139,7 @@
     },
     {
       "company": "Medwakh.com Inc",
-      "productName": "Othmani Hookah Tobacco Crème de Menthe 1000 G 35.274 OZ",
+      "productName": "Othmani Hookah Tobacco CrÃ¨me de Menthe 1000 G 35.274 OZ",
       "category": "Waterpipe/Hookah",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -146152,7 +146152,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-06-30",
-      "id": "9924de3e7b20ffa3"
+      "id": "99e970cf67ce44df"
     },
     {
       "company": "Medwakh.com Inc",
@@ -150296,11 +150296,11 @@
       "decisionSummary": "N/A",
       "environmentalAssessment": "N/A",
       "fonsi": "N/A",
-      "stn": "GF2014694",
+      "stn": "GF2014694Â",
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-12-07",
-      "id": "7ec663578090de01"
+      "id": "9c5dc3316896a2b3"
     },
     {
       "company": "Medwakh.com Inc",
@@ -150398,11 +150398,11 @@
       "decisionSummary": "N/A",
       "environmentalAssessment": "N/A",
       "fonsi": "N/A",
-      "stn": "GF2014700",
+      "stn": "GF2014700Â",
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-12-07",
-      "id": "8faa1334bfd9ee44"
+      "id": "7c11fe081af63c9e"
     },
     {
       "company": "Medwakh.com Inc",
@@ -152497,7 +152497,7 @@
     },
     {
       "company": "Medwakh.com Inc",
-      "productName": "Othmani Hookah Tobacco Crème de Menthe 100g/3.53 ozs",
+      "productName": "Othmani Hookah Tobacco CrÃ¨me de Menthe 100g/3.53 ozs",
       "category": "Waterpipe/Hookah",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -152510,7 +152510,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-06-30",
-      "id": "0819357abe66d7e0"
+      "id": "a999d1055a472e57"
     },
     {
       "company": "Medwakh.com Inc",
@@ -159161,7 +159161,7 @@
     },
     {
       "company": "Miami Cigar and Company",
-      "productName": "Tatiana Miniature Capuccino 3 ½ X 26 Bundle of 25",
+      "productName": "Tatiana Miniature Capuccino 3 Â½ X 26 Bundle of 25",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -159174,7 +159174,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-05-08",
-      "id": "92f0335a0f051878"
+      "id": "d34f068c138ed7ee"
     },
     {
       "company": "Miami Cigar and Company",
@@ -159841,7 +159841,7 @@
     },
     {
       "company": "Miami Cigar and Company",
-      "productName": "Tatiana Miniature Mandarin 3 ½ x 26 Tin 10",
+      "productName": "Tatiana Miniature Mandarin 3 Â½ x 26 Tin 10",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -159854,11 +159854,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2022-02-18",
-      "id": "2814d200e16fc4fd"
+      "id": "43c50d70fb01ffb6"
     },
     {
       "company": "Miami Cigar and Company",
-      "productName": "Tatiana Miniature Vanilla 3 ½ x 26 Tin 10",
+      "productName": "Tatiana Miniature Vanilla 3 Â½ x 26 Tin 10",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -159871,7 +159871,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2022-02-18",
-      "id": "7547fe912361442d"
+      "id": "86b700ac9f6eb8cb"
     },
     {
       "company": "Miami Cigar and Company",
@@ -160368,7 +160368,7 @@
     },
     {
       "company": "Midwest Tobacco Tube Inc. dba Great Midwest Tube",
-      "productName": "Wild Bill???s Regular 100 mm 200 Count",
+      "productName": "Wild BillÆ??s Regular 100 mm 200 Count",
       "category": "Roll-Your-Own",
       "subCategory": "Filtered Cigarette Tube",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -160381,11 +160381,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2015-10-07",
-      "id": "310d957afc3c800a"
+      "id": "7656a37424ed5b59"
     },
     {
       "company": "Midwest Tobacco Tube Inc. dba Great Midwest Tube",
-      "productName": "Wild Bill???s Smooth 100 mm 200 Count",
+      "productName": "Wild BillÆ??s Smooth 100 mm 200 Count",
       "category": "Roll-Your-Own",
       "subCategory": "Filtered Cigarette Tube",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -160398,7 +160398,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2015-10-07",
-      "id": "0f25d8d4fd9f9260"
+      "id": "1b50ae4960b47d91"
     },
     {
       "company": "Midwest Tobacco Tube Inc. dba Great Midwest Tube",
@@ -160538,7 +160538,7 @@
     },
     {
       "company": "Midwest Tobacco Tube Inc. dba Great Midwest Tube",
-      "productName": "Buckeye???s Best Regular 100 mm Size 200 Count",
+      "productName": "BuckeyeÆ??s Best Regular 100 mm Size 200 Count",
       "category": "Roll-Your-Own",
       "subCategory": "Filtered Cigarette Tube",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -160551,11 +160551,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2015-10-07",
-      "id": "9402d31e5a925ba5"
+      "id": "4517febabddb43a7"
     },
     {
       "company": "Midwest Tobacco Tube Inc. dba Great Midwest Tube",
-      "productName": "Buckeye???s Best Smooth 100 mm Size 200 Count",
+      "productName": "BuckeyeÆ??s Best Smooth 100 mm Size 200 Count",
       "category": "Roll-Your-Own",
       "subCategory": "Filtered Cigarette Tube",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -160568,7 +160568,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2015-10-07",
-      "id": "adab6a4d76eaf478"
+      "id": "0a460449d09f9b54"
     },
     {
       "company": "Midwest Tobacco Tube Inc. dba Great Midwest Tube",
@@ -160730,7 +160730,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -160747,7 +160747,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -160764,7 +160764,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -160781,7 +160781,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -160798,7 +160798,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -160815,7 +160815,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -160832,7 +160832,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -160849,7 +160849,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -160866,7 +160866,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -160883,7 +160883,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -160900,7 +160900,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -160917,7 +160917,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -160934,7 +160934,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -160951,7 +160951,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -160968,7 +160968,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -160985,7 +160985,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -161002,7 +161002,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -161019,7 +161019,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -161036,7 +161036,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -161053,7 +161053,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -161070,7 +161070,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -161087,7 +161087,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -161104,7 +161104,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -161121,7 +161121,7 @@
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
       "actionDate": "10/30/2026",
-      "orderLetter": "http://www.accessdata.fda.gov/Static/searchtobacco/2026/Nov/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
+      "orderLetter": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_MRKT_ORDR_LTR_PM0008689_OCT_30_2026_Redacted.pdf",
       "decisionSummary": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_TPL_REV_PM0008689_OCT_29_2026_Redacted.pdf",
       "environmentalAssessment": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_ENV_ASSMNT_PM0008689_OCT_22_2026_Redacted.pdf",
       "fonsi": "https://www.accessdata.fda.gov/Static/searchtobacco/velo/MBINC_AUG_2024_B1.2_FONSI_PM0008689_OCT_23_2026_RIF.pdf",
@@ -164176,7 +164176,7 @@
     },
     {
       "company": "National Tobacco Company, L.P.",
-      "productName": "Stoker?s 24-M 16 oz bag",
+      "productName": "Stokerâs 24-M 16 oz bag",
       "category": "Smokeless",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -164189,11 +164189,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-06-01",
-      "id": "0e9a628ad8324f01"
+      "id": "cb06794e5df65cdd"
     },
     {
       "company": "National Tobacco Company, L.P.",
-      "productName": "Stoker?s Butternut 16 oz bag",
+      "productName": "Stokerâs Butternut 16 oz bag",
       "category": "Smokeless",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -164206,11 +164206,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-06-01",
-      "id": "c5611c5a731ecad6"
+      "id": "39b8c1797033bd96"
     },
     {
       "company": "National Tobacco Company, L.P.",
-      "productName": "Stoker?s Wintergreen 16 oz bag",
+      "productName": "Stokerâs Wintergreen 16 oz bag",
       "category": "Smokeless",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -164223,7 +164223,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-06-01",
-      "id": "7b824cacd5342226"
+      "id": "d0250b2aea8382dc"
     },
     {
       "company": "National Tobacco Company, L.P.",
@@ -164754,7 +164754,7 @@
     },
     {
       "company": "Native Trading Associates LLC",
-      "productName": "Native Menthol King Hard Pack (Green)",
+      "productName": "Native Menthol King Hard Pack (Green)Â",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -164767,7 +164767,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-10-14",
-      "id": "fe3c8c38af19f6e7"
+      "id": "a79161522468c210"
     },
     {
       "company": "Native Trading Associates LLC",
@@ -166692,7 +166692,7 @@
     },
     {
       "company": "Nicaragua American Cigars S.A.",
-      "productName": "JR Edicion Limitada Alternative 6 ¾ x 48 Romeo y Julieta Hermoso No. 1",
+      "productName": "JR Edicion Limitada Alternative 6 Â¾ x 48 Romeo y Julieta Hermoso No. 1",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -166705,7 +166705,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-11-23",
-      "id": "87398c3bda704c16"
+      "id": "aa6c997ee93a5423"
     },
     {
       "company": "Nicaragua American Cigars S.A.",
@@ -166794,7 +166794,7 @@
     },
     {
       "company": "Nicaragua American Cigars S.A.",
-      "productName": "La Finca Cazadore Bundle 6 ½ x 46",
+      "productName": "La Finca Cazadore Bundle 6 Â½ x 46",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -166807,7 +166807,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-10-08",
-      "id": "351083728a8ce258"
+      "id": "6b819a63ad6410be"
     },
     {
       "company": "Nicaragua American Cigars S.A.",
@@ -170058,7 +170058,7 @@
     },
     {
       "company": "Nick's Cigar Company",
-      "productName": "Cielo Eros 5 ½ X 44",
+      "productName": "Cielo Eros 5 Â½ X 44",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -170071,7 +170071,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-06-23",
-      "id": "045bdde6eaade4b9"
+      "id": "2515c3ea9c660fa1"
     },
     {
       "company": "Nick's Cigar Company",
@@ -175600,7 +175600,7 @@
     },
     {
       "company": "Ohserase Manufacturing LLC",
-      "productName": "Niagara?s Soft Kings (Blue)",
+      "productName": "Niagaraâs Soft Kings (Blue)",
       "category": "Cigarette",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -175613,7 +175613,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-04-05",
-      "id": "418e3c9de255bc5c"
+      "id": "58c62c64c88a4d9e"
     },
     {
       "company": "Ohserase Manufacturing LLC",
@@ -176178,7 +176178,7 @@
     },
     {
       "company": "Oliva Cigar Company",
-      "productName": "FLOR DE OLIVA 5 ¾ x 43",
+      "productName": "FLOR DE OLIVA 5 Â¾ x 43",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -176191,7 +176191,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-02-21",
-      "id": "254b1837bedeb0e5"
+      "id": "9e45c4335e583def"
     },
     {
       "company": "Oliva Cigar Company",
@@ -178847,7 +178847,7 @@
     },
     {
       "company": "Oliva Cigar Company",
-      "productName": "SELECTION 2000 6 ½ X 52",
+      "productName": "SELECTION 2000 6 Â½ X 52",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -178860,7 +178860,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-03-19",
-      "id": "c49a55d7ff0a67e4"
+      "id": "cbd05f2cd3928b59"
     },
     {
       "company": "Oliva Cigar Company",
@@ -179799,7 +179799,7 @@
     },
     {
       "company": "Oliva Cigar Company",
-      "productName": "FLOR DE OLIVA CONNECTICUT TORPEDO 6 ½ X 52",
+      "productName": "FLOR DE OLIVA CONNECTICUT TORPEDO 6 Â½ X 52",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -179812,7 +179812,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-03-05",
-      "id": "de34242af24b3829"
+      "id": "619563cbcdb91882"
     },
     {
       "company": "Oliva Cigar Company",
@@ -180173,7 +180173,7 @@
     },
     {
       "company": "Oliva Cigar Company",
-      "productName": "FLOR DE OLIVA 6 ½ x 52 MADURO",
+      "productName": "FLOR DE OLIVA 6 Â½ x 52 MADURO",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -180186,7 +180186,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-06-14",
-      "id": "1e0499350c160304"
+      "id": "b2e34a430b608834"
     },
     {
       "company": "Oliva Cigar Company",
@@ -183771,7 +183771,7 @@
       "fonsi": "https://www.accessdata.fda.gov/static/searchtobacco/2020/PhilipM-FONSI-PM0000634.pdf",
       "stn": "PM0000634",
       "associatedMrtp": "MR0000254.PD3",
-      "additionalInformation": "The linked order letter includes both the original order letter dated 12/7/2020 and updated order letter dated 3/24/2025. At the time of authorization, FDA categorized this product as a non-combusted cigarette.\" FDA began categorizing these products as \"heated tobacco products\" in 2021.",
+      "additionalInformation": "The linked order letter includes both the original order letter dated 12/7/2020 and updated order letter dated 3/24/2025. At the time of authorization, FDA categorized this product as a non-combustedÂ cigarette.\" FDA began categorizing these products as \"heated tobacco products\" in 2021.",
       "actionDateIso": "2020-12-07",
       "id": "cae0eff03bc31172"
     },
@@ -184576,7 +184576,7 @@
     },
     {
       "company": "Philip Morris USA Inc.",
-      "productName": "L&M Turkish Blend 100?s Box",
+      "productName": "L&M Turkish Blend 100âs Box",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -184589,7 +184589,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2019-01-24",
-      "id": "e4040f2c1b79d19d"
+      "id": "743fa10e38b49673"
     },
     {
       "company": "Philip Morris USA Inc.",
@@ -185443,7 +185443,7 @@
     },
     {
       "company": "Philip Morris USA Inc.",
-      "productName": "Marlboro Menthol Black Special Blend 100?s Box",
+      "productName": "Marlboro Menthol Black Special Blend 100âs Box",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -185456,11 +185456,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2025-06-13",
-      "id": "90be7235deb10e4e"
+      "id": "db8f17e8323ad8cf"
     },
     {
       "company": "Philip Morris USA Inc.",
-      "productName": "Marlboro Menthol 100?s Box",
+      "productName": "Marlboro Menthol 100âs Box",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -185473,7 +185473,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2025-07-08",
-      "id": "1013bcf27b7143db"
+      "id": "986ba1703e2cdb01"
     },
     {
       "company": "Philip Morris USA Inc.",
@@ -191988,7 +191988,7 @@
     },
     {
       "company": "Philip Morris USA Inc.",
-      "productName": "Marlboro Gold Pack 100?s Soft Pack",
+      "productName": "Marlboro Gold Pack 100âs Soft Pack",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -191997,11 +191997,11 @@
       "decisionSummary": "https://www.fda.gov/media/134325/download?attachment",
       "environmentalAssessment": "https://www.fda.gov/media/134322/download?attachment",
       "fonsi": "https://www.fda.gov/media/134323/download?attachment",
-      "stn": "SE0015260",
+      "stn": "SE0015260Â",
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2019-09-05",
-      "id": "72a767cb302e5d50"
+      "id": "08866056cb7c3da9"
     },
     {
       "company": "Philip Morris USA Inc.",
@@ -192056,7 +192056,7 @@
     },
     {
       "company": "Philip Morris USA Inc.",
-      "productName": "Marlboro 100's Box",
+      "productName": "Marlboro 100's BoxÂ",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -192069,7 +192069,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-03-13",
-      "id": "28cc29ce85fc0254"
+      "id": "9941ff24cffa5ddc"
     },
     {
       "company": "Philip Morris USA Inc.",
@@ -192651,7 +192651,7 @@
     },
     {
       "company": "Philip Morris USA Inc.",
-      "productName": "Marlboro Black Special Blend 100?s Box",
+      "productName": "Marlboro Black Special Blend 100âs Box",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -192660,11 +192660,11 @@
       "decisionSummary": "https://www.fda.gov/media/146089/download?attachment",
       "environmentalAssessment": "https://www.fda.gov/media/146086/download?attachment",
       "fonsi": "https://www.fda.gov/media/146087/download?attachment",
-      "stn": "SE0015539",
+      "stn": "SE0015539Â",
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-06-23",
-      "id": "72ab29152af6f0ac"
+      "id": "2df472dc389ae5bc"
     },
     {
       "company": "Philip Morris USA Inc.",
@@ -192753,7 +192753,7 @@
     },
     {
       "company": "Philip Morris USA Inc.",
-      "productName": "Marlboro Black Special Blend Box",
+      "productName": "Marlboro Black Special Blend BoxÂ",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -192766,7 +192766,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-02-19",
-      "id": "194f199a3a447ba2"
+      "id": "046057984006bdd2"
     },
     {
       "company": "Philip Morris USA Inc.",
@@ -193008,7 +193008,7 @@
     },
     {
       "company": "Philip Morris USA Inc.",
-      "productName": "Marlboro Black Special Blend Box",
+      "productName": "Marlboro Black Special Blend BoxÂ",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -193021,7 +193021,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-03-18",
-      "id": "6d030cb5db90961b"
+      "id": "8e686a77d2efd81e"
     },
     {
       "company": "Philip Morris USA Inc.",
@@ -193314,7 +193314,7 @@
     },
     {
       "company": "Philip Morris USA Inc.",
-      "productName": "Marlboro Menthol Black Special Blend 100's Box",
+      "productName": "Marlboro Menthol Black Special Blend 100's BoxÂ",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -193327,7 +193327,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-04-29",
-      "id": "019761357691979e"
+      "id": "427d1a3323e76dd3"
     },
     {
       "company": "Philip Morris USA Inc.",
@@ -193348,7 +193348,7 @@
     },
     {
       "company": "Philip Morris USA Inc.",
-      "productName": "Marlboro Menthol Special Select 100's Box",
+      "productName": "Marlboro Menthol Special Select 100's BoxÂ",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -193361,7 +193361,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-08-10",
-      "id": "751b2be331348c98"
+      "id": "21f106627d2273e2"
     },
     {
       "company": "Philip Morris USA Inc.",
@@ -193484,7 +193484,7 @@
     },
     {
       "company": "Philip Morris USA Inc.",
-      "productName": "Marlboro Menthol Special Select 100's Box",
+      "productName": "Marlboro Menthol Special Select 100's BoxÂ",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -193497,7 +193497,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-08-10",
-      "id": "347df0a573f2844c"
+      "id": "bf0074575e8762df"
     },
     {
       "company": "Philip Morris USA Inc.",
@@ -195252,7 +195252,7 @@
     },
     {
       "company": "Philip Morris USA Inc.",
-      "productName": "Marlboro Silver Pack 100?s Box",
+      "productName": "Marlboro Silver Pack 100âs Box",
       "category": "Cigarette",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -195265,7 +195265,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-07-02",
-      "id": "d1351e82a1c61178"
+      "id": "89ed42775d8d7bcb"
     },
     {
       "company": "Philip Morris USA Inc.",
@@ -195303,7 +195303,7 @@
     },
     {
       "company": "Philip Morris USA Inc.",
-      "productName": "Marlboro Special Blend (Gold Pack) 100?s Box",
+      "productName": "Marlboro Special Blend (Gold Pack) 100âs Box",
       "category": "Cigarette",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -195316,7 +195316,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-08-14",
-      "id": "1a80298f1ad87a8b"
+      "id": "4a944db1550bf184"
     },
     {
       "company": "Philip Morris USA Inc.",
@@ -195405,7 +195405,7 @@
     },
     {
       "company": "Philip Morris USA Inc.",
-      "productName": "Merit Menthol Silver Pack 100?s Soft Pack",
+      "productName": "Merit Menthol Silver Pack 100âs Soft Pack",
       "category": "Cigarette",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -195418,7 +195418,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-08-14",
-      "id": "02c9fafffe92011f"
+      "id": "d4e1fcac2ba4cfda"
     },
     {
       "company": "Philip Morris USA Inc.",
@@ -195456,7 +195456,7 @@
     },
     {
       "company": "Philip Morris USA Inc.",
-      "productName": "Parliament (White Pack) 100?s Box",
+      "productName": "Parliament (White Pack) 100âs Box",
       "category": "Cigarette",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -195469,7 +195469,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-08-14",
-      "id": "87a9ef7ab59419b8"
+      "id": "492cda70ee8c587b"
     },
     {
       "company": "Philip Morris USA Inc.",
@@ -195524,7 +195524,7 @@
     },
     {
       "company": "Philip Morris USA Inc.",
-      "productName": "Parliament Menthol (White Pack) 100?s Box",
+      "productName": "Parliament Menthol (White Pack) 100âs Box",
       "category": "Cigarette",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -195537,7 +195537,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-08-14",
-      "id": "e5a0cc855a5d0790"
+      "id": "c5816a0ce2dbdb33"
     },
     {
       "company": "Philip Morris USA Inc.",
@@ -195592,7 +195592,7 @@
     },
     {
       "company": "Philip Morris USA Inc.",
-      "productName": "Players Filter 100?s Box",
+      "productName": "Players Filter 100âs Box",
       "category": "Cigarette",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -195605,11 +195605,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-08-14",
-      "id": "9816f1a242bb8b4f"
+      "id": "06b7912f69faa7af"
     },
     {
       "company": "Philip Morris USA Inc.",
-      "productName": "Saratoga 120?s Box",
+      "productName": "Saratoga 120âs Box",
       "category": "Cigarette",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -195622,11 +195622,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-08-14",
-      "id": "25d3c980f4209076"
+      "id": "92e278e5c45797a8"
     },
     {
       "company": "Philip Morris USA Inc.",
-      "productName": "Virginia Slims 120?s Gold Pack Box",
+      "productName": "Virginia Slims 120âs Gold Pack Box",
       "category": "Cigarette",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -195639,11 +195639,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-08-14",
-      "id": "988e5aa9f3540518"
+      "id": "721c7f2e10123862"
     },
     {
       "company": "Philip Morris USA Inc.",
-      "productName": "Virginia Slims 120?s Menthol Silver Pack Box",
+      "productName": "Virginia Slims 120âs Menthol Silver Pack Box",
       "category": "Cigarette",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -195656,11 +195656,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-08-14",
-      "id": "ef72b18d316bf110"
+      "id": "204523ff06b2eead"
     },
     {
       "company": "Philip Morris USA Inc.",
-      "productName": "Virginia Slims 120?s Silver Pack Box",
+      "productName": "Virginia Slims 120âs Silver Pack Box",
       "category": "Cigarette",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -195673,7 +195673,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-08-14",
-      "id": "576dd69116d5ea99"
+      "id": "5bc861eeb5b6991b"
     },
     {
       "company": "Philip Morris USA Inc.",
@@ -201746,7 +201746,7 @@
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
-      "productName": "Pall Mall Menthol Green Filter 100",
+      "productName": "Pall Mall Menthol Green Filter 100Â",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -201755,11 +201755,11 @@
       "decisionSummary": "https://www.fda.gov/media/122679/download?attachment",
       "environmentalAssessment": "https://www.fda.gov/media/122676/download?attachment",
       "fonsi": "https://www.fda.gov/media/122682/download?attachment",
-      "stn": "EX0000214",
+      "stn": "EX0000214Â Â",
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-05-08",
-      "id": "2399489951829834"
+      "id": "ced2eaed4efe0a43"
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
@@ -201823,11 +201823,11 @@
       "decisionSummary": "https://www.fda.gov/media/122667/download?attachment",
       "environmentalAssessment": "https://www.fda.gov/media/122680/download?attachment",
       "fonsi": "https://www.fda.gov/media/122683/download?attachment",
-      "stn": "EX0000217",
+      "stn": "EX0000217Â Â",
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-06-13",
-      "id": "c943c1cf3d7cb3f4"
+      "id": "d8b53c3d3818d712"
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
@@ -201848,7 +201848,7 @@
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
-      "productName": "Vantage Classic Menthol 100 Soft Pack",
+      "productName": "Vantage Classic Menthol 100 Soft PackÂ",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -201857,11 +201857,11 @@
       "decisionSummary": "https://www.fda.gov/media/122668/download?attachment",
       "environmentalAssessment": "https://www.fda.gov/media/122681/download?attachment",
       "fonsi": "https://www.fda.gov/media/122672/download?attachment",
-      "stn": "EX0000219",
+      "stn": "EX0000219Â Â",
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-06-18",
-      "id": "b1a46cb2a44f351c"
+      "id": "920076dd4990ac23"
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
@@ -203208,7 +203208,7 @@
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
-      "productName": "Now Red Soft Pack",
+      "productName": "Now Red Soft PackÂ",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -203221,7 +203221,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-02-13",
-      "id": "ecd611926107d627"
+      "id": "f40728ae6ff04ad3"
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
@@ -203973,7 +203973,7 @@
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
-      "productName": "Camel No. 9 Smooth Menthe",
+      "productName": "Camel No. 9 Smooth MentheÂ",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -203986,11 +203986,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-05-20",
-      "id": "5002be4b8ad10b3f"
+      "id": "30756b4a57e7491d"
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
-      "productName": "Camel No. 9 Smooth Taste",
+      "productName": "Camel No. 9 Smooth TasteÂ",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -204003,7 +204003,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-05-20",
-      "id": "232e96a21011c713"
+      "id": "54f2c1fef9b0ec1d"
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
@@ -204279,7 +204279,7 @@
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
-      "productName": "More Gold Slim 120 Soft Pack",
+      "productName": "More Gold Slim 120 Soft PackÂ Â Â Â",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -204292,7 +204292,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-01-07",
-      "id": "3f98c4a12ab5f0e4"
+      "id": "42e20c1eb2173701"
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
@@ -204925,7 +204925,7 @@
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
-      "productName": "True Blue Box",
+      "productName": "True Blue BoxÂ Â Â",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -204938,11 +204938,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-04-22",
-      "id": "f02c9c5651bbb1d9"
+      "id": "e775e59177c09270"
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
-      "productName": "True Blue Box",
+      "productName": "True Blue BoxÂ",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -204955,7 +204955,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-04-22",
-      "id": "cb563be45644d7ea"
+      "id": "d82e222a2dfabb3f"
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
@@ -205010,7 +205010,7 @@
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
-      "productName": "True Blue 100 Box",
+      "productName": "True Blue 100 BoxÂ",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -205023,7 +205023,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-03-17",
-      "id": "8799d9bb0e707375"
+      "id": "d67c8a39757d678d"
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
@@ -205129,7 +205129,7 @@
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
-      "productName": "Pall Mall Blue Filter 100 Box",
+      "productName": "Pall Mall Blue Filter 100 BoxÂ",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -205142,7 +205142,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-04-22",
-      "id": "722d9fe914fd90aa"
+      "id": "6564075fe65c1b45"
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
@@ -205214,7 +205214,7 @@
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
-      "productName": "Pall Mall Orange Filter 100 Box",
+      "productName": "Pall Mall Orange Filter 100 BoxÂ",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -205227,7 +205227,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-04-22",
-      "id": "e5dadd634f72dd3b"
+      "id": "95bd84eae1aebaf1"
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
@@ -205469,7 +205469,7 @@
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
-      "productName": "Old Gold Filter 100 Box",
+      "productName": "Old Gold Filter 100 BoxÂ",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -205482,7 +205482,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-11-04",
-      "id": "ed9ed42e3daf98c1"
+      "id": "92d8d899e5a9ba42"
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
@@ -206013,7 +206013,7 @@
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
-      "productName": "Camel Classic Blue Box",
+      "productName": "Camel Classic BlueÂ Box",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -206026,7 +206026,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-06-29",
-      "id": "7af998fa1ff784a6"
+      "id": "684d5bca711eb71c"
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
@@ -225818,7 +225818,7 @@
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
-      "productName": "Newport Non-Menthol Box",
+      "productName": "Newport Non-Menthol BoxÂ",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -225831,7 +225831,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-07-13",
-      "id": "a0d8d8f1effa4cf6"
+      "id": "71a84c5790882cbf"
     },
     {
       "company": "R.J. Reynolds Tobacco Company",
@@ -226736,7 +226736,7 @@
     },
     {
       "company": "RBJ Sales Inc.",
-      "productName": "Stoker?s Fine Cut Natural 12 oz tub",
+      "productName": "Stokerâs Fine Cut Natural 12 oz tub",
       "category": "Smokeless",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -226749,11 +226749,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-04-05",
-      "id": "f67c7b1d9af83f4a"
+      "id": "0b03a0b3680bcf5f"
     },
     {
       "company": "RBJ Sales Inc.",
-      "productName": "Stoker?s Fine Cut Wintergreen 12 oz tub",
+      "productName": "Stokerâs Fine Cut Wintergreen 12 oz tub",
       "category": "Smokeless",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -226766,11 +226766,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-04-05",
-      "id": "7e3cfef0bd889f73"
+      "id": "e835dd3402d055d7"
     },
     {
       "company": "RBJ Sales Inc.",
-      "productName": "Stoker?s Long Cut Mint 1.2 oz can",
+      "productName": "Stokerâs Long Cut Mint 1.2 oz can",
       "category": "Smokeless",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -226783,11 +226783,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-04-05",
-      "id": "2298745767b54fc1"
+      "id": "b9a62c3d0331debb"
     },
     {
       "company": "RBJ Sales Inc.",
-      "productName": "Stoker?s Long Cut Straight 1.2 oz can",
+      "productName": "Stokerâs Long Cut Straight 1.2 oz can",
       "category": "Smokeless",
       "subCategory": "",
       "submissionType": "SE - Removed From Review",
@@ -226800,7 +226800,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-04-05",
-      "id": "b16a54cc0f6b8b1c"
+      "id": "94d47dd237f1c717"
     },
     {
       "company": "Reel Smoker's Cigar Distributors, Inc.",
@@ -227127,7 +227127,7 @@
     },
     {
       "company": "Reel Smoker's Cigar Distributors, Inc.",
-      "productName": "Navigator 4 ¾ x 46 Wheel 50- Maduro",
+      "productName": "Navigator 4 Â¾ x 46 Wheel 50- Maduro",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -227140,7 +227140,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2022-01-20",
-      "id": "fa8f81b7360ba94e"
+      "id": "4b095d827aae1c14"
     },
     {
       "company": "Reel Smoker's Cigar Distributors, Inc.",
@@ -227484,7 +227484,7 @@
     },
     {
       "company": "Reel Smoker's Cigar Distributors, Inc.",
-      "productName": "Naked 5 ½ x 44 Bun 25",
+      "productName": "Naked 5 Â½ x 44 Bun 25",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -227497,7 +227497,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2022-01-14",
-      "id": "12a50c5fd6375b55"
+      "id": "cd461350163f1495"
     },
     {
       "company": "Reel Smoker's Cigar Distributors, Inc.",
@@ -227688,7 +227688,7 @@
     },
     {
       "company": "Reel Smoker's Cigar Distributors, Inc.",
-      "productName": "El Secreto Cubano 4 ¼ x 46 Torpedo Box 25",
+      "productName": "El Secreto Cubano 4 Â¼ x 46 Torpedo Box 25",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -227701,7 +227701,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2022-04-26",
-      "id": "3c7b1925fe46c98a"
+      "id": "d07e8aa284eebe7f"
     },
     {
       "company": "Reel Smoker's Cigar Distributors, Inc.",
@@ -228028,7 +228028,7 @@
     },
     {
       "company": "Republic Tobacco, LP",
-      "productName": "OCB Organic Hemp 1 ¼ Size",
+      "productName": "OCB Organic Hemp 1 Â¼ Size",
       "category": "Roll-Your-Own",
       "subCategory": "Rolling Paper",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -228041,7 +228041,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2013-10-09",
-      "id": "52150bf35557febe"
+      "id": "e0ecfbeb8269eaa8"
     },
     {
       "company": "Republic Tobacco, LP",
@@ -230935,7 +230935,7 @@
     },
     {
       "company": "Republic Tobacco, LP",
-      "productName": "Top Menthol King Size Injector Tubes",
+      "productName": "Top Â Menthol King Size Injector Tubes",
       "category": "Roll-Your-Own",
       "subCategory": "Filtered Cigarette Tube",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -230948,7 +230948,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-03-12",
-      "id": "03e50052089e550a"
+      "id": "6710df83932ddbc1"
     },
     {
       "company": "Republic Tobacco, LP",
@@ -231326,7 +231326,7 @@
     },
     {
       "company": "Roll4You, s.r.o.",
-      "productName": "Xcaliber 1 ¼ Cigarette Papers",
+      "productName": "Xcaliber 1 Â¼ Cigarette Papers",
       "category": "Roll-Your-Own",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -231339,7 +231339,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2019-11-12",
-      "id": "3f5e1ea52e57fc5f"
+      "id": "3743e9d9fbcf2134"
     },
     {
       "company": "Roll4You, s.r.o.",
@@ -245062,7 +245062,7 @@
     },
     {
       "company": "Santa Fe Natural Tobacco Company, Inc.",
-      "productName": "Natural American Spirit 100% US Grown Tobacco Mellow Taste",
+      "productName": "Natural American Spirit 100% US Grown Tobacco Mellow TasteÂ",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -245071,11 +245071,11 @@
       "decisionSummary": "https://www.fda.gov/media/128720/download?attachment",
       "environmentalAssessment": "https://www.fda.gov/media/128710/download?attachment",
       "fonsi": "https://www.fda.gov/media/128711/download?attachment",
-      "stn": "EX0000263",
+      "stn": "EX0000263Â",
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-11-06",
-      "id": "b85fccaf22b92387"
+      "id": "bb0128a5d03eb4d8"
     },
     {
       "company": "Santa Fe Natural Tobacco Company, Inc.",
@@ -248377,7 +248377,7 @@
     },
     {
       "company": "Seneca-Cayuga Tobacco Company",
-      "productName": "Skydancer Black 100?s HP",
+      "productName": "Skydancer Black 100âs HP",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -248390,7 +248390,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2025-03-26",
-      "id": "f3172ceefc3b93e0"
+      "id": "93654a1b6efe586b"
     },
     {
       "company": "Seneca-Cayuga Tobacco Company",
@@ -248411,7 +248411,7 @@
     },
     {
       "company": "Seneca-Cayuga Tobacco Company",
-      "productName": "Skydancer Black 100?s SP",
+      "productName": "Skydancer Black 100âs SP",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -248424,7 +248424,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2025-03-26",
-      "id": "ba06ee4cd1fda1c7"
+      "id": "9faf230fd1e386e8"
     },
     {
       "company": "Seneca-Cayuga Tobacco Company",
@@ -248513,7 +248513,7 @@
     },
     {
       "company": "Seneca-Cayuga Tobacco Company",
-      "productName": "Skydancer Gold 100?s HP",
+      "productName": "Skydancer Gold 100âs HP",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -248526,11 +248526,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2025-03-26",
-      "id": "4e3744d28517243b"
+      "id": "27806f988e77a7d6"
     },
     {
       "company": "Seneca-Cayuga Tobacco Company",
-      "productName": "Skydancer Menthol Gold 100?s HP",
+      "productName": "Skydancer Menthol Gold 100âs HP",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -248543,11 +248543,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2025-03-26",
-      "id": "76cdba1346e859fb"
+      "id": "143224a1a13f6dcc"
     },
     {
       "company": "Seneca-Cayuga Tobacco Company",
-      "productName": "Skydancer Silver 100?s HP",
+      "productName": "Skydancer Silver 100âs HP",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -248560,11 +248560,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2025-03-26",
-      "id": "f8c6781bd2b62519"
+      "id": "b6ad4ad69902dfe5"
     },
     {
       "company": "Seneca-Cayuga Tobacco Company",
-      "productName": "Skydancer Gold 100?s SP",
+      "productName": "Skydancer Gold 100âs SP",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -248577,7 +248577,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2025-03-26",
-      "id": "557e944acc956a0e"
+      "id": "c604d728188cb3f0"
     },
     {
       "company": "Seneca-Cayuga Tobacco Company",
@@ -248598,7 +248598,7 @@
     },
     {
       "company": "Seneca-Cayuga Tobacco Company",
-      "productName": "Skydancer Silver 100?s SP",
+      "productName": "Skydancer Silver 100âs SP",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -248611,7 +248611,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2025-03-26",
-      "id": "c41f9445bb898372"
+      "id": "e8cc13ccaccbbe30"
     },
     {
       "company": "Seneca-Cayuga Tobacco Company",
@@ -248683,7 +248683,7 @@
     },
     {
       "company": "Seneca-Cayuga Tobacco Company",
-      "productName": "Skydancer Menthol Gold 100?s SP",
+      "productName": "Skydancer Menthol Gold 100âs SP",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -248696,7 +248696,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2025-03-26",
-      "id": "75841cc45057aa8f"
+      "id": "7fe5fb92148e6745"
     },
     {
       "company": "Seneca-Cayuga Tobacco Company",
@@ -248717,7 +248717,7 @@
     },
     {
       "company": "Seneca-Cayuga Tobacco Company",
-      "productName": "Skydancer Black 100?s HP",
+      "productName": "Skydancer Black 100âs HP",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -248730,7 +248730,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2025-03-26",
-      "id": "12940ca44f34ed5d"
+      "id": "fdfc34160a634c03"
     },
     {
       "company": "Seneca-Cayuga Tobacco Company",
@@ -248836,7 +248836,7 @@
     },
     {
       "company": "Seneca-Cayuga Tobacco Company",
-      "productName": "Skydancer Black 100?s SP",
+      "productName": "Skydancer Black 100âs SP",
       "category": "Cigarette",
       "subCategory": "Filtered",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -248849,7 +248849,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2025-03-26",
-      "id": "dcefbfba700ceec6"
+      "id": "fb4bfc43506cb71d"
     },
     {
       "company": "Seneca-Cayuga Tobacco Company",
@@ -249600,7 +249600,7 @@
       "id": "48b237b6dad5907d"
     },
     {
-      "company": "Sherman?s 1400 Broadway, N.Y.C., LLC",
+      "company": "Shermanâs 1400 Broadway, N.Y.C., LLC",
       "productName": "MCD Menthol",
       "category": "Cigarette",
       "subCategory": "",
@@ -249614,10 +249614,10 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-04-05",
-      "id": "20cae350fe9bca63"
+      "id": "d225b48c69e3c5ef"
     },
     {
-      "company": "Sherman?s 1400 Broadway, N.Y.C., LLC",
+      "company": "Shermanâs 1400 Broadway, N.Y.C., LLC",
       "productName": "MCD Silver",
       "category": "Cigarette",
       "subCategory": "",
@@ -249631,10 +249631,10 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-04-05",
-      "id": "84b5f7306e0dcbb7"
+      "id": "c2235feaa028de76"
     },
     {
-      "company": "Sherman?s 1400 Broadway, N.Y.C., LLC",
+      "company": "Shermanâs 1400 Broadway, N.Y.C., LLC",
       "productName": "Naturals Blue King",
       "category": "Cigarette",
       "subCategory": "",
@@ -249648,10 +249648,10 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-04-05",
-      "id": "0e5b0164e86f1d63"
+      "id": "76637fd7e29dd0c3"
     },
     {
-      "company": "Sherman?s 1400 Broadway, N.Y.C., LLC",
+      "company": "Shermanâs 1400 Broadway, N.Y.C., LLC",
       "productName": "Naturals Menthol King",
       "category": "Cigarette",
       "subCategory": "",
@@ -249665,10 +249665,10 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-04-05",
-      "id": "58c5e2c770d05859"
+      "id": "e3ef70a50ffbc9a9"
     },
     {
-      "company": "Sherman?s 1400 Broadway, N.Y.C., LLC",
+      "company": "Shermanâs 1400 Broadway, N.Y.C., LLC",
       "productName": "New York Cut Menthol",
       "category": "Cigarette",
       "subCategory": "",
@@ -249682,7 +249682,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2018-04-05",
-      "id": "1f6225e1f60cd053"
+      "id": "192264827d1d1928"
     },
     {
       "company": "Show Cigars Inc.",
@@ -250842,7 +250842,7 @@
     },
     {
       "company": "Silverfoiltubes International, Inc.",
-      "productName": "ZICO Red Cigarette Tubes ? King Size",
+      "productName": "ZICO Red Cigarette Tubes â King Size",
       "category": "Roll-Your-Own",
       "subCategory": "Filtered Cigarette Tube",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -250855,11 +250855,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2015-02-24",
-      "id": "dd0fc0d622940074"
+      "id": "114513bc946e1aa5"
     },
     {
       "company": "Silverfoiltubes International, Inc.",
-      "productName": "ZICO Red Cigarette Tubes ? 100mm",
+      "productName": "ZICO Red Cigarette Tubes â 100mm",
       "category": "Roll-Your-Own",
       "subCategory": "Filtered Cigarette Tube",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -250872,11 +250872,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2015-02-24",
-      "id": "58e0347ef9993225"
+      "id": "906fa0e3bf7f21fc"
     },
     {
       "company": "Silverfoiltubes International, Inc.",
-      "productName": "ZICO Blue Cigarette Tubes ? King Size",
+      "productName": "ZICO Blue Cigarette Tubes â King Size",
       "category": "Roll-Your-Own",
       "subCategory": "Filtered Cigarette Tube",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -250889,11 +250889,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2015-02-24",
-      "id": "37101e8c9ea46756"
+      "id": "78c86cd0d726fae0"
     },
     {
       "company": "Silverfoiltubes International, Inc.",
-      "productName": "ZICO Green Cigarette Tubes ? King Size",
+      "productName": "ZICO Green Cigarette Tubes â King Size",
       "category": "Roll-Your-Own",
       "subCategory": "Filtered Cigarette Tube",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -250906,7 +250906,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2015-02-24",
-      "id": "1c6a743d3c808ffa"
+      "id": "c090609b8de9dbde"
     },
     {
       "company": "Silverfoiltubes International, Inc.",
@@ -252925,11 +252925,11 @@
       "decisionSummary": "https://www.fda.gov/media/156055/download?attachment",
       "environmentalAssessment": "-",
       "fonsi": "-",
-      "stn": "S£0023367",
+      "stn": "SÂ£0023367",
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-09-28",
-      "id": "981c4d34a5541709"
+      "id": "861853356d0901f5"
     },
     {
       "company": "Soex India Pvt. LTD",
@@ -252942,11 +252942,11 @@
       "decisionSummary": "https://www.fda.gov/media/156055/download?attachment",
       "environmentalAssessment": "-",
       "fonsi": "-",
-      "stn": "S£0023368",
+      "stn": "SÂ£0023368",
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-09-28",
-      "id": "25145c583ba8248f"
+      "id": "9f5a89cf9b333d5b"
     },
     {
       "company": "Southern Cross Tobacco Company Inc.",
@@ -258084,7 +258084,7 @@
     },
     {
       "company": "Sutliff Tobacco Company, LLC",
-      "productName": "Kwik Trip Irish Crème 1.5 oz",
+      "productName": "Kwik Trip Irish CrÃ¨me 1.5 oz",
       "category": "Pipe",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -258097,7 +258097,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2019-11-25",
-      "id": "14cac98e43852971"
+      "id": "0c9c232e38055a64"
     },
     {
       "company": "Sutliff Tobacco Company, LLC",
@@ -258254,7 +258254,7 @@
     },
     {
       "company": "Sutliff Tobacco Company, LLC",
-      "productName": "701 Crème Brulee",
+      "productName": "701 CrÃ¨me Brulee",
       "category": "Pipe",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -258267,7 +258267,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2019-11-26",
-      "id": "56ff2f78561a6f6e"
+      "id": "098a55cd54468933"
     },
     {
       "company": "Sutliff Tobacco Company, LLC",
@@ -264221,7 +264221,7 @@
     },
     {
       "company": "Sutliff Tobacco Company, LLC",
-      "productName": "D52 Peaches & Crème",
+      "productName": "D52 Peaches & CrÃ¨me",
       "category": "Pipe",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -264234,7 +264234,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-02-28",
-      "id": "d7360343aa2ae576"
+      "id": "8e68174acb62f2e4"
     },
     {
       "company": "Sutliff Tobacco Company, LLC",
@@ -266244,7 +266244,7 @@
     },
     {
       "company": "Sutliff Tobacco Company, LLC",
-      "productName": "Tobacco Galleria Irish Crème 1.5 oz",
+      "productName": "Tobacco Galleria Irish CrÃ¨me 1.5 oz",
       "category": "Pipe",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -266257,11 +266257,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-05-28",
-      "id": "6a0e5f20e5d97d9c"
+      "id": "8191525a11f5bc36"
     },
     {
       "company": "Sutliff Tobacco Company, LLC",
-      "productName": "Tobacco Galleria Irish Crème",
+      "productName": "Tobacco Galleria Irish CrÃ¨me",
       "category": "Pipe",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -266274,7 +266274,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-05-28",
-      "id": "b885a1188a191206"
+      "id": "5bb536fc3bbda0fd"
     },
     {
       "company": "Sutliff Tobacco Company, LLC",
@@ -268403,7 +268403,7 @@
     },
     {
       "company": "Sutliff Tobacco Company, LLC",
-      "productName": "SPS-2006 Apricots & Crème",
+      "productName": "SPS-2006 Apricots & CrÃ¨me",
       "category": "Pipe",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -268416,7 +268416,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-06-05",
-      "id": "f7bce2a5fb214630"
+      "id": "990502b4293b1c16"
     },
     {
       "company": "Sutliff Tobacco Company, LLC",
@@ -272789,7 +272789,7 @@
     },
     {
       "company": "Sutliff Tobacco Company, LLC",
-      "productName": "XK-7 Irish CrÃ¨me 8 oz",
+      "productName": "XK-7 Irish CrÃÂ¨me 8 oz",
       "category": "Pipe",
       "subCategory": "Pipe Tobacco Filler",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -272802,7 +272802,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-12-20",
-      "id": "687c612b1e330783"
+      "id": "b70822b4dd7b50df"
     },
     {
       "company": "Sutliff Tobacco Company, LLC",
@@ -275389,7 +275389,7 @@
       "id": "30dfef18f064a046"
     },
     {
-      "company": "Swedish Match USA, Inc.",
+      "company": "Swedish Match USA, Inc.Â",
       "productName": "ZYN ULTRA Smooth 9 mg",
       "category": "Other",
       "subCategory": "Other",
@@ -275403,10 +275403,10 @@
       "associatedMrtp": "",
       "additionalInformation": "This product is commonly referred to as a nicotine pouch.",
       "actionDateIso": "2026-08-21",
-      "id": "8ed70f76e628564f"
+      "id": "4187f9608f45ed7e"
     },
     {
-      "company": "Swedish Match USA, Inc.",
+      "company": "Swedish Match USA, Inc.Â",
       "productName": "ZYN ULTRA Peppermint 9 mg",
       "category": "Other",
       "subCategory": "Other",
@@ -275420,10 +275420,10 @@
       "associatedMrtp": "",
       "additionalInformation": "This product is commonly referred to as a nicotine pouch.",
       "actionDateIso": "2026-08-21",
-      "id": "ea2a947be8f20edb"
+      "id": "f6cd04e70f229dc8"
     },
     {
-      "company": "Swedish Match USA, Inc.",
+      "company": "Swedish Match USA, Inc.Â",
       "productName": "ZYN ULTRA Citrus 9 mg",
       "category": "Other",
       "subCategory": "Other",
@@ -275437,10 +275437,10 @@
       "associatedMrtp": "",
       "additionalInformation": "This product is commonly referred to as a nicotine pouch.",
       "actionDateIso": "2026-08-21",
-      "id": "67902fdc5fe88d6b"
+      "id": "b16f70316cba2296"
     },
     {
-      "company": "Swedish Match USA, Inc.",
+      "company": "Swedish Match USA, Inc.Â",
       "productName": "ZYN ULTRA Chill 9 mg",
       "category": "Other",
       "subCategory": "Other",
@@ -275454,10 +275454,10 @@
       "associatedMrtp": "",
       "additionalInformation": "This product is commonly referred to as a nicotine pouch.",
       "actionDateIso": "2026-08-21",
-      "id": "eeddc75fa384765a"
+      "id": "476c103494a0b209"
     },
     {
-      "company": "Swedish Match USA, Inc.",
+      "company": "Swedish Match USA, Inc.Â",
       "productName": "ZYN ULTRA Menthol 9 mg",
       "category": "Other",
       "subCategory": "Other",
@@ -275471,10 +275471,10 @@
       "associatedMrtp": "",
       "additionalInformation": "This product is commonly referred to as a nicotine pouch.",
       "actionDateIso": "2026-08-21",
-      "id": "f70531a6976f156c"
+      "id": "afc473204d3e1cc7"
     },
     {
-      "company": "Swedish Match USA, Inc.",
+      "company": "Swedish Match USA, Inc.Â",
       "productName": "ZYN ULTRA Deep Freeze 9 mg",
       "category": "Other",
       "subCategory": "Other",
@@ -275488,10 +275488,10 @@
       "associatedMrtp": "",
       "additionalInformation": "This product is commonly referred to as a nicotine pouch.",
       "actionDateIso": "2026-08-21",
-      "id": "69c176f57b7ddd8f"
+      "id": "5d161a46f6565c3a"
     },
     {
-      "company": "Swedish Match USA, Inc.",
+      "company": "Swedish Match USA, Inc.Â",
       "productName": "ZYN ULTRA Smooth 11 mg",
       "category": "Other",
       "subCategory": "Other",
@@ -275505,10 +275505,10 @@
       "associatedMrtp": "",
       "additionalInformation": "This product is commonly referred to as a nicotine pouch.",
       "actionDateIso": "2026-08-21",
-      "id": "0ed87c80dd97142c"
+      "id": "9483efc4b59f073b"
     },
     {
-      "company": "Swedish Match USA, Inc.",
+      "company": "Swedish Match USA, Inc.Â",
       "productName": "ZYN ULTRA Cool Mint 9 mg",
       "category": "Other",
       "subCategory": "Other",
@@ -275522,10 +275522,10 @@
       "associatedMrtp": "",
       "additionalInformation": "This product is commonly referred to as a nicotine pouch.",
       "actionDateIso": "2026-08-21",
-      "id": "2c389643eff6460e"
+      "id": "58f843a230a766bf"
     },
     {
-      "company": "Swedish Match USA, Inc.",
+      "company": "Swedish Match USA, Inc.Â",
       "productName": "ZYN ULTRA Spearmint 9 mg",
       "category": "Other",
       "subCategory": "Other",
@@ -275539,10 +275539,10 @@
       "associatedMrtp": "",
       "additionalInformation": "This product is commonly referred to as a nicotine pouch.",
       "actionDateIso": "2026-08-21",
-      "id": "2753c27826d5363f"
+      "id": "b6586679b5f5096d"
     },
     {
-      "company": "Swedish Match USA, Inc.",
+      "company": "Swedish Match USA, Inc.Â",
       "productName": "ZYN ULTRA Wintergreen 9 mg",
       "category": "Other",
       "subCategory": "Other",
@@ -275556,10 +275556,10 @@
       "associatedMrtp": "",
       "additionalInformation": "This product is commonly referred to as a nicotine pouch.",
       "actionDateIso": "2026-08-21",
-      "id": "a82546e9683a62aa"
+      "id": "01816a9627b2c074"
     },
     {
-      "company": "Swedish Match USA, Inc.",
+      "company": "Swedish Match USA, Inc.Â",
       "productName": "ZYN ULTRA Wintergreen Chill 9 mg",
       "category": "Other",
       "subCategory": "Other",
@@ -275573,7 +275573,7 @@
       "associatedMrtp": "",
       "additionalInformation": "This product is commonly referred to as a nicotine pouch.",
       "actionDateIso": "2026-08-21",
-      "id": "987d59f3c0bc88e7"
+      "id": "74e7ba2902e699ca"
     },
     {
       "company": "Swisher International Inc.",
@@ -277447,7 +277447,7 @@
     },
     {
       "company": "Tabacalera Palma Ltd.",
-      "productName": "Doña Inès Churchill Maduro 7x54 Box of 25",
+      "productName": "DoÃ±a InÃ¨s Churchill Maduro 7x54 Box of 25",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -277460,11 +277460,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-06-01",
-      "id": "3c0237989a1bc0db"
+      "id": "fe95dcd99744d86d"
     },
     {
       "company": "Tabacalera Palma Ltd.",
-      "productName": "Doña Inès Churchill Sumatra 7x54 Box of 25",
+      "productName": "DoÃ±a InÃ¨s Churchill Sumatra 7x54 Box of 25",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -277477,11 +277477,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-06-01",
-      "id": "2ad0994cdbc7c98e"
+      "id": "28c3eff49197a2e9"
     },
     {
       "company": "Tabacalera Palma Ltd.",
-      "productName": "Doña Inès Lonsdale Sumatra 6.5x44 Box of 25",
+      "productName": "DoÃ±a InÃ¨s Lonsdale Sumatra 6.5x44 Box of 25",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -277494,11 +277494,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-06-01",
-      "id": "812cdf26783d175c"
+      "id": "b29a99b3cfae75b3"
     },
     {
       "company": "Tabacalera Palma Ltd.",
-      "productName": "Doña Inès Robusto Sumatra 5x52 Box of 25",
+      "productName": "DoÃ±a InÃ¨s Robusto Sumatra 5x52 Box of 25",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -277511,11 +277511,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-06-01",
-      "id": "1ededc3cbb18c7f5"
+      "id": "41506bb2d13b0dc4"
     },
     {
       "company": "Tabacalera Palma Ltd.",
-      "productName": "Doña Inés Toro Maduro 6x52 Box of 25",
+      "productName": "DoÃ±a InÃ©s Toro Maduro 6x52 Box of 25",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -277528,11 +277528,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-11-03",
-      "id": "907aefbed15b3f72"
+      "id": "0e816285184124f8"
     },
     {
       "company": "Tabacalera Palma Ltd.",
-      "productName": "Doña Inés Toro Sumatra 6x52 Box of 25",
+      "productName": "DoÃ±a InÃ©s Toro Sumatra 6x52 Box of 25",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -277545,7 +277545,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-11-30",
-      "id": "8e67ed183d926f36"
+      "id": "bf66ea9528853274"
     },
     {
       "company": "Tabacalera Palma Ltd.",
@@ -277651,7 +277651,7 @@
     },
     {
       "company": "Tabacalera Palma Ltd.",
-      "productName": "Doña Inés Toro Maduro 6x52 Box of 25",
+      "productName": "DoÃ±a InÃ©s Toro Maduro 6x52 Box of 25",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -277664,11 +277664,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-06-03",
-      "id": "d633c0e66a9625a1"
+      "id": "78c83373a78641b4"
     },
     {
       "company": "Tabacalera Palma Ltd.",
-      "productName": "Doña Inès Toro Sumatra 6x52 Box of 25",
+      "productName": "DoÃ±a InÃ¨s Toro Sumatra 6x52 Box of 25",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -277681,7 +277681,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-06-03",
-      "id": "a63ad1705cfb5025"
+      "id": "573af4a4d95b395c"
     },
     {
       "company": "Tabacalera Palma Ltd.",
@@ -278042,7 +278042,7 @@
     },
     {
       "company": "Tabacalera Palma Ltd.",
-      "productName": "American Stogies Super Churchill Habano 6 ¾ x 62 Box of 25",
+      "productName": "American Stogies Super Churchill Habano 6 Â¾ x 62 Box of 25",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -278055,7 +278055,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-12-30",
-      "id": "72660fc8d50b3f42"
+      "id": "3355ac2a1fbc5ad7"
     },
     {
       "company": "Tabacalera Palma Ltd.",
@@ -286372,7 +286372,7 @@
     },
     {
       "company": "Tabacos de Exportacion Inc.",
-      "productName": "Roller's Choice Pequeño",
+      "productName": "Roller's Choice PequeÃ±o",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -286385,7 +286385,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-12-22",
-      "id": "df64fb958a1e7ec3"
+      "id": "097a6c5327966445"
     },
     {
       "company": "Tabacos de Exportacion Inc.",
@@ -293087,7 +293087,7 @@
     },
     {
       "company": "Top Tobacco, LP",
-      "productName": "High Card Gold 5 oz. Medium Bag",
+      "productName": "High CardÂ Gold 5 oz. Medium Bag",
       "category": "Pipe",
       "subCategory": "Pipe Tobacco Filler",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -293100,11 +293100,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2019-11-04",
-      "id": "d2771656f783608b"
+      "id": "3043d2caeef5ff39"
     },
     {
       "company": "Top Tobacco, LP",
-      "productName": "Largo Menthol 0.75 oz. Pouch",
+      "productName": "LargoÂ Menthol 0.75 oz. Pouch",
       "category": "Pipe",
       "subCategory": "Pipe Tobacco Filler",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -293117,11 +293117,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2019-11-04",
-      "id": "fe0903bcd53ae0da"
+      "id": "d40d4f71e416fd47"
     },
     {
       "company": "Top Tobacco, LP",
-      "productName": "Gambler Regular 1 oz. Mini Bag",
+      "productName": "GamblerÂ Regular 1 oz. Mini Bag",
       "category": "Pipe",
       "subCategory": "Pipe Tobacco Filler",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -293134,7 +293134,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2019-11-04",
-      "id": "8fcdf3460bbcde8a"
+      "id": "9c536a55b4d8e735"
     },
     {
       "company": "Top Tobacco, LP",
@@ -294668,7 +294668,7 @@
     },
     {
       "company": "Topical Tobacco, Inc.",
-      "productName": "Honduran Special Selection Corona Gorda Natural 6¼ x 44 Bun 25",
+      "productName": "Honduran Special Selection Corona Gorda Natural 6Â¼ x 44 Bun 25",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -294681,7 +294681,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-06-14",
-      "id": "d8780bddf1046d52"
+      "id": "a252694b7a304cfb"
     },
     {
       "company": "Topical Tobacco, Inc.",
@@ -294719,7 +294719,7 @@
     },
     {
       "company": "Topical Tobacco, Inc.",
-      "productName": "Cuban Leaf Rare Connecticut Habano SVP Torpedo 6¼ x 52 Bun 20",
+      "productName": "Cuban Leaf Rare Connecticut Habano SVP Torpedo 6Â¼ x 52 Bun 20",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -294732,11 +294732,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-06-08",
-      "id": "75c4f17685282080"
+      "id": "bf55adb894b95d4f"
     },
     {
       "company": "Topical Tobacco, Inc.",
-      "productName": "Cuban Leaf Rare Connecticut Habano SVP Rothchild 4½ x 50 Box 50",
+      "productName": "Cuban Leaf Rare Connecticut Habano SVP Rothchild 4Â½ x 50 Box 50",
       "category": "Cigar",
       "subCategory": "",
       "submissionType": "PTP Determination Req - Established Pre-Existing Tobacco Product",
@@ -294749,7 +294749,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-06-08",
-      "id": "49de92291400bb46"
+      "id": "caf243ed2c19bb49"
     },
     {
       "company": "Topical Tobacco, Inc.",
@@ -297150,7 +297150,7 @@
     },
     {
       "company": "U.S. Smokeless Tobacco Company LLC",
-      "productName": "VERVE® Discs Blue Mint",
+      "productName": "VERVEÂ® Discs Blue Mint",
       "category": "Other",
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
@@ -297163,11 +297163,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-10-19",
-      "id": "221c5aad8cb39d99"
+      "id": "08894d56a5d51d5c"
     },
     {
       "company": "U.S. Smokeless Tobacco Company LLC",
-      "productName": "VERVE® Chews Blue Mint",
+      "productName": "VERVEÂ® Chews Blue Mint",
       "category": "Other",
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
@@ -297180,11 +297180,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-10-19",
-      "id": "49bd5ee72e55908c"
+      "id": "0a4c5e21fee45d39"
     },
     {
       "company": "U.S. Smokeless Tobacco Company LLC",
-      "productName": "VERVE® Discs Green Mint",
+      "productName": "VERVEÂ® Discs Green Mint",
       "category": "Other",
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
@@ -297197,11 +297197,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-10-19",
-      "id": "41b3f4764d3dd9cc"
+      "id": "642ce6f2c0c0aef1"
     },
     {
       "company": "U.S. Smokeless Tobacco Company LLC",
-      "productName": "VERVE® Chews Green Mint",
+      "productName": "VERVEÂ® Chews Green Mint",
       "category": "Other",
       "subCategory": "Other",
       "submissionType": "PMTA - Marketing Granted Order",
@@ -297214,7 +297214,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2021-10-19",
-      "id": "c064dd2dac1bd037"
+      "id": "ea1a2e410286e842"
     },
     {
       "company": "U.S. Smokeless Tobacco Company LLC",
@@ -297541,7 +297541,7 @@
     },
     {
       "company": "U.S. Smokeless Tobacco Company LLC",
-      "productName": "Husky Long Cut Wintergreen",
+      "productName": "Husky Long Cut WintergreenÂ",
       "category": "Smokeless",
       "subCategory": "Loose Moist Snuff",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -297554,11 +297554,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-05-19",
-      "id": "1710e56a346c09d1"
+      "id": "a957bc65053ca550"
     },
     {
       "company": "U.S. Smokeless Tobacco Company LLC",
-      "productName": "Husky Long Cut Wintergreen",
+      "productName": "Husky Long Cut WintergreenÂ",
       "category": "Smokeless",
       "subCategory": "Loose Moist Snuff",
       "submissionType": "SE - Substantially Equivalent Order",
@@ -297571,7 +297571,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-05-19",
-      "id": "97b41294dcab0080"
+      "id": "4ab5eaef90bee714"
     },
     {
       "company": "U.S. Smokeless Tobacco Company LLC",
@@ -301485,7 +301485,7 @@
     },
     {
       "company": "Vandenberg Special Products, B.V.",
-      "productName": "Cones Unbleached 1 ¼ 6 Piece",
+      "productName": "Cones Unbleached 1 Â¼ 6 PieceÂ",
       "category": "Roll-Your-Own",
       "subCategory": "Non-Filtered Cigarette Tube",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -301498,11 +301498,11 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-04-09",
-      "id": "e2f4a74d26af61ea"
+      "id": "fbe55ad5b2fccc0a"
     },
     {
       "company": "Vandenberg Special Products, B.V.",
-      "productName": "Cones Unbleached King Size Bulk",
+      "productName": "Cones Unbleached King Size BulkÂ",
       "category": "Roll-Your-Own",
       "subCategory": "Non-Filtered Cigarette Tube",
       "submissionType": "EXREQ - Found Exempt Order",
@@ -301515,7 +301515,7 @@
       "associatedMrtp": "",
       "additionalInformation": "",
       "actionDateIso": "2020-07-08",
-      "id": "cbf65a17f83d0225"
+      "id": "bb92d622763f5da5"
     },
     {
       "company": "Vandenberg Special Products, B.V.",
