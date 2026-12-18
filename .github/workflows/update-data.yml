@@ -27,18 +27,8 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Install search browser
-        run: |
-          python3 -m venv "$RUNNER_TEMP/registry"
-          source "$RUNNER_TEMP/registry/bin/activate"
-          pip install playwright==1.55.0
-          python -m playwright install --with-deps chromium
-          echo "$RUNNER_TEMP/registry/bin" >> "$GITHUB_PATH"
-
       - name: Download and compare FDA records
         run: npm run update:data
-        env:
-          FDA_PROXY: ${{ secrets.FDA_PROXY }}
 
       - name: Commit updated data
         uses: stefanzweifel/git-auto-commit-action@v5

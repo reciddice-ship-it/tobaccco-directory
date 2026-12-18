@@ -5,7 +5,7 @@ import { existsSync } from "node:fs";
 import { promisify } from "node:util";
 
 const FDA_EXPORT_URL =
-  "https://www.accessdata.fda.gov/scripts/searchtobacco/";
+  "https://www.accessdata.fda.gov/scripts/searchtobacco/index.cfm?action=export.viewFile";
 const DATA_DIR = new URL("../data/", import.meta.url);
 const CURRENT_FILE = new URL("current.json", DATA_DIR);
 const CHANGES_FILE = new URL("changes.json", DATA_DIR);
@@ -26,20 +26,17 @@ const fieldMap = {
   "FONSI": "fonsi",
   "STN": "stn",
   "Associated MRTP": "associatedMrtp",
-  "Additional Information": "additionalInformation",
-  "Additional Information Link": "additionalInformationLink"
+  "Additional Information": "additionalInformation"
 };
 
 async function main() {
   await mkdir(DATA_DIR, { recursive: true });
 
-  const old = await readJsonIfExists(CURRENT_FILE);
-  const previous = old?.sourceMethod === "category-search-v1" ? old : null;
-  const { stdout } = await execFileAsync("python3", [new URL("./search.py", import.meta.url).pathname], { maxBuffer: 64 * 1024 * 1024 });
-  const { rows, asOf, csvText, expected } = JSON.parse(stdout);
+  const previous = await readJsonIfExists(CURRENT_FILE);
+  const csvText = await downloadCsv();
+  const { asOf, rows } = parseExport(csvText);
   const records = rows.map(normalizeRecord).filter(Boolean);
 
-  if (!records.length || records.length !== expected) throw new Error("FDA search count mismatch");
   if (previous?.totalRecords && records.length < previous.totalRecords * (1 - MAX_RECORD_DROP_RATIO)) {
     throw new Error(
       `FDA export returned ${records.length.toLocaleString()} records, down from ${previous.totalRecords.toLocaleString()}. ` +
@@ -52,7 +49,6 @@ async function main() {
   const generatedAt = new Date().toISOString();
 
   const current = {
-    sourceMethod: "category-search-v1",
     source: FDA_EXPORT_URL,
     sourcePage: "https://www.accessdata.fda.gov/scripts/searchtobacco/",
     asOf,
@@ -81,6 +77,97 @@ async function main() {
   console.log(
     `Wrote ${records.length.toLocaleString()} FDA tobacco product records (${newRecords.length.toLocaleString()} new).`
   );
+}
+
+async function downloadCsv() {
+  const { stdout } = await execFileAsync(
+    "curl",
+    [
+      "--fail",
+      "--silent",
+      "--show-error",
+      "--location",
+      "--max-time",
+      "60",
+      "--user-agent",
+      "Mozilla/5.0",
+      "--referer",
+      "https://www.accessdata.fda.gov/scripts/searchtobacco/",
+      FDA_EXPORT_URL
+    ],
+    {
+      encoding: "latin1",
+      maxBuffer: 25 * 1024 * 1024
+    }
+  );
+
+  const text = stdout;
+
+  if (!text.includes("\"Company\",\"Product Name\"")) {
+    throw new Error("FDA response did not look like the tobacco product CSV export.");
+  }
+
+  return text.replace(/\r\n/g, "\n");
+}
+
+function parseExport(text) {
+  const lines = text.split("\n");
+  const asOfMatch = lines[0]?.match(/data as of\s+(.+)$/i);
+  const csvStart = lines.findIndex((line) => line.startsWith("\"Company\""));
+  if (csvStart === -1) {
+    throw new Error("Could not find CSV header row in FDA export.");
+  }
+
+  const headers = parseCsvLine(lines[csvStart]);
+  const objects = lines
+    .slice(csvStart + 1)
+    .map(parseCsvLine)
+    .filter((row) => row.some((value) => value.trim() !== ""))
+    .map((row) =>
+      Object.fromEntries(headers.map((header, index) => [header.trim(), row[index]?.trim() ?? ""]))
+    );
+
+  return {
+    asOf: asOfMatch?.[1]?.trim() ?? null,
+    rows: objects
+  };
+}
+
+function parseCsvLine(line) {
+  const row = [];
+  let value = "";
+  let quoted = false;
+
+  for (let index = 0; index < line.length; index += 1) {
+    const char = line[index];
+    const next = line[index + 1];
+
+    if (quoted) {
+      if (char === "\"" && next === "\"") {
+        value += "\"";
+        index += 1;
+      } else if (char === "\"" && (next === "," || next === undefined)) {
+        quoted = false;
+      } else if (char === "\"") {
+        value += char;
+      } else {
+        value += char;
+      }
+      continue;
+    }
+
+    if (char === "\"") {
+      quoted = true;
+    } else if (char === ",") {
+      row.push(value);
+      value = "";
+    } else {
+      value += char;
+    }
+  }
+
+  row.push(value);
+  return row;
 }
 
 function normalizeRecord(row) {
