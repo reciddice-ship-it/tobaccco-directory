@@ -78,7 +78,7 @@ def scrape(page):
 
 if __name__=='__main__':
     with sync_playwright() as pw:
-        b=pw.chromium.launch()
+        b=pw.chromium.launch(channel="chrome")
         try:
             print(json.dumps(scrape(b.new_page()),ensure_ascii=False))
         finally:
