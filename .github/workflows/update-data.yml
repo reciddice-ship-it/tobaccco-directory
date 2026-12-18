@@ -32,7 +32,7 @@ jobs:
           python3 -m venv "$RUNNER_TEMP/registry"
           source "$RUNNER_TEMP/registry/bin/activate"
           pip install playwright==1.55.0
-          google-chrome --version
+          python -m playwright install --with-deps chromium
           echo "$RUNNER_TEMP/registry/bin" >> "$GITHUB_PATH"
 
       - name: Download and compare FDA records

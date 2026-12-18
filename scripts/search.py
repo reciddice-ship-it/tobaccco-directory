@@ -1,5 +1,5 @@
 import csv, io, json, re, sys
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeoutError
 
 URL = 'https://www.accessdata.fda.gov/scripts/searchtobacco/'
 HEAD = next(csv.reader(['"Company","Product Name","Category","Sub-Category","Submission Type - Marketing Authority","Date of Action","Order Letter","Decision Summary","Environmental Assessment","FONSI","STN","Associated MRTP","Additional Information","Additional Information Link"']))
@@ -41,7 +41,14 @@ def batch(page, size, previous):
     }""")
 
 def scrape(page):
-    page.goto(URL,wait_until='domcontentloaded')
+    for attempt in range(3):
+        try:
+            page.goto(URL,wait_until='domcontentloaded',timeout=90000)
+            break
+        except PlaywrightTimeoutError:
+            if attempt==2:
+                raise
+            page.wait_for_timeout(5000)
     page.get_by_role('group',name='Category',exact=True).get_by_role('button').click()
     page.get_by_role('link',name='Check all',exact=True).click()
     page.get_by_role('textbox',name=re.compile('Search Company')).click()
@@ -78,7 +85,7 @@ def scrape(page):
 
 if __name__=='__main__':
     with sync_playwright() as pw:
-        b=pw.chromium.launch(channel="chrome")
+        b=pw.chromium.launch()
         try:
             print(json.dumps(scrape(b.new_page()),ensure_ascii=False))
         finally:
