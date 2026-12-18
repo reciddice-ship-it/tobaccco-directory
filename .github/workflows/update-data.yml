@@ -8,7 +8,7 @@ on:
     paths:
       - ".github/workflows/update-data.yml"
       - "package.json"
-      - "scripts/update-data.mjs"
+      - "scripts/**"
   schedule:
     - cron: "23 11 * * *"
 
@@ -26,6 +26,14 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "22"
+
+      - name: Install search browser
+        run: |
+          python3 -m venv "$RUNNER_TEMP/registry"
+          source "$RUNNER_TEMP/registry/bin/activate"
+          pip install playwright==1.55.0
+          python -m playwright install --with-deps chromium
+          echo "$RUNNER_TEMP/registry/bin" >> "$GITHUB_PATH"
 
       - name: Download and compare FDA records
         run: npm run update:data

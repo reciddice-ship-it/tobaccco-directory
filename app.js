@@ -37,6 +37,7 @@ const els = {
 };
 
 init().catch((error) => {
+  els.sourceDate.textContent = "Scan unavailable";
   els.scanNote.textContent = "The registry data could not be loaded.";
   els.rows.innerHTML = `<tr><td colspan="7" class="empty">${escapeHtml(error.message)}</td></tr>`;
 });
@@ -56,12 +57,13 @@ async function init() {
   fillSelect(els.category, "All categories", uniqueValues(state.records, "category"));
   fillSelect(els.submissionType, "All authorities", uniqueValues(state.records, "submissionType"));
 
-  els.sourceDate.textContent = `FDA data as of ${current.asOf ?? "unknown"}; scanned ${formatDateTime(current.generatedAt)}`;
+  const latest = findLatestActionDate(state.records);
+  els.sourceDate.textContent = describeSnapshot(current, latest);
   els.totalRecords.textContent = formatNumber(current.totalRecords);
   els.newRecords.textContent = formatNumber(changes.newRecordCount ?? 0);
-  els.latestAction.textContent = formatDisplayDate(findLatestActionDate(state.records));
+  els.latestAction.textContent = formatDisplayDate(latest);
   els.scanNote.textContent = changes.firstRun
-    ? "Baseline scan complete. New products will be flagged after the next update."
+    ? "FDA search baseline established. New products will be flagged after the next update."
     : `${formatNumber(changes.newRecordCount)} records were added since the previous scan.`;
 
   bindEvents();
@@ -246,7 +248,7 @@ function renderRow(record) {
     ["EA", record.environmentalAssessment],
     ["FONSI", record.fonsi]
   ]
-    .filter(([, url]) => Boolean(url))
+    .filter(([, url]) => /^https?:\/\//i.test(url))
     .map(([label, url]) => `<a href="${escapeAttribute(url)}" target="_blank" rel="noreferrer">${label}</a>`)
     .join("");
 
@@ -314,15 +316,25 @@ function buildSearchText(record) {
   return [
     record.company,
     record.productName,
-    record.category,
-    record.subCategory,
-    record.submissionType,
     record.stn,
     record.associatedMrtp,
     record.additionalInformation
   ]
     .join(" ")
     .toLowerCase();
+}
+
+function describeSnapshot(current, latest) {
+  const scanned = "Last scan " + formatDateTime(current.generatedAt);
+  const match = /^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec(current.asOf ?? "");
+  if (current.sourceMethod !== "category-search-v1") return "Unverified legacy data · Check FDA before relying on these results";
+  if (!match) return scanned;
+  const [, month, day, year] = match;
+  const stamp = [year, month.padStart(2, "0"), day.padStart(2, "0")].join("-");
+  if (stamp < latest) {
+    return scanned + " · FDA export date (" + current.asOf + ") predates listed actions.";
+  }
+  return scanned + " · FDA data as of " + current.asOf;
 }
 
 function findLatestActionDate(records) {
