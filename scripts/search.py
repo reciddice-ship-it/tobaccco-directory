@@ -1,5 +1,26 @@
-import csv, io, json, re, sys
+import csv, io, json, os, re, sys
+from urllib.parse import urlsplit, urlunsplit
 from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeoutError
+
+def proxy_config():
+    # FDA tarpits the interactive search app when it is reached from a
+    # datacenter IP (e.g. GitHub-hosted runners), so route the browser
+    # through a residential proxy when FDA_PROXY is set. Accepts a full
+    # URL, optionally with inline credentials:
+    #   http://user:pass@host:port  or  http://host:port
+    raw = (os.environ.get('FDA_PROXY') or '').strip()
+    if not raw:
+        return None
+    if '://' not in raw:
+        raw = 'http://' + raw
+    parts = urlsplit(raw)
+    server = urlunsplit((parts.scheme, parts.hostname + (f':{parts.port}' if parts.port else ''), '', '', ''))
+    cfg = {'server': server}
+    if parts.username:
+        cfg['username'] = parts.username
+    if parts.password:
+        cfg['password'] = parts.password
+    return cfg
 
 URL = 'https://www.accessdata.fda.gov/scripts/searchtobacco/'
 HEAD = next(csv.reader(['"Company","Product Name","Category","Sub-Category","Submission Type - Marketing Authority","Date of Action","Order Letter","Decision Summary","Environmental Assessment","FONSI","STN","Associated MRTP","Additional Information","Additional Information Link"']))
@@ -85,7 +106,8 @@ def scrape(page):
 
 if __name__=='__main__':
     with sync_playwright() as pw:
-        b=pw.chromium.launch()
+        proxy=proxy_config()
+        b=pw.chromium.launch(proxy=proxy) if proxy else pw.chromium.launch()
         try:
             print(json.dumps(scrape(b.new_page()),ensure_ascii=False))
         finally:
