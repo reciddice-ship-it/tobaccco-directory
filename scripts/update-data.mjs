@@ -37,6 +37,23 @@ async function main() {
   const { asOf, rows } = parseExport(csvText);
   const records = rows.map(normalizeRecord).filter(Boolean);
 
+  // Refuse to replace a newer snapshot with an older one. FDA's bulk export
+  // (this endpoint) can lag its live database by months; when it does, skip the
+  // run rather than regressing the published "as of" date.
+  const parseAsOf = (value) => {
+    const match = /^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec((value ?? "").trim());
+    return match ? new Date(Number(match[3]), Number(match[1]) - 1, Number(match[2])) : null;
+  };
+  const incomingAsOf = parseAsOf(asOf);
+  const existingAsOf = parseAsOf(previous?.asOf);
+  if (incomingAsOf && existingAsOf && incomingAsOf < existingAsOf) {
+    console.log(
+      `FDA export "data as of" ${asOf} is older than the current snapshot (${previous.asOf}); ` +
+        "skipping to avoid regressing the published data."
+    );
+    return;
+  }
+
   if (previous?.totalRecords && records.length < previous.totalRecords * (1 - MAX_RECORD_DROP_RATIO)) {
     throw new Error(
       `FDA export returned ${records.length.toLocaleString()} records, down from ${previous.totalRecords.toLocaleString()}. ` +
